@@ -88,6 +88,14 @@ html {
   background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
     url("./public/NO.\ 1.jpg");
 }
+/* ===========================
+   Hero Section Background
+   =========================== */
+.herro-section {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("./public/about\ background.png");
+}
+
 
 /* ===========================
    Custom Scrollbar
@@ -248,6 +256,69 @@ button:focus {
     font-size: 1rem;
   }
 }
+/* ===========================
+   FULL WIDTH LAYOUT FIX
+   (NO CLASS OR ID CHANGES)
+   =========================== */
+
+/* Ensure full viewport width */
+html, body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Force all sections to span full width */
+section {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Fix sections that appear centered with white sides */
+section > * {
+  max-width: 100%;
+}
+
+/* Common wrapper fixes (in case you used any of these) */
+.container,
+.wrapper,
+.content,
+.main,
+.inner,
+.page {
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Fix hero section width */
+.hero-section {
+  width: 100%;
+  max-width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Fix CTA / Join sections width */
+.cta-section,
+.join-section {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Team section width fix */
+.team-section {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Remove accidental horizontal padding causing gaps */
+section {
+  padding-left: 0;
+  padding-right: 0;
+}
+
 
 /* ===========================
    Print Styles

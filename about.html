@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Hyped Eid Community</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- External CSS file -->
+  <link rel="stylesheet" href="about.css">
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            'poppins': ['Poppins', 'sans-serif'],
+          },
+          colors: {
+    // PRIMARY: Dark Red/Maroon from the logo text (Used for main buttons, link hovers)
+    'primary': '#B55A53',
+    // PRIMARY-DARK: Darker shade for hover states
+    'primary-dark': '#9A4C46',
+    
+    // SECONDARY: Soft Rose Pink from the logo flowers (Used for accents, borders)
+    'secondary': '#E0ACAC',
+    // SECONDARY-DARK: Deeper rose for contrast or secondary hovers
+    'secondary-dark': '#C99898',
+}
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-gray-800">
+
+  <header class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+           <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+           <div class="social-icons">
+              <a href="YOUR_FACEBOOK_LINK" target="_blank" class="icon facebook">
+                 <i class="fab fa-facebook-f"></i>
+              </a>
+               <a href="YOUR_INSTAGRAM_LINK" target="_blank" class="icon instagram">
+                  <i class="fab fa-instagram"></i>
+                </a>
+              <a href="" target="_blank" class="icon x">
+               <i class="fab fa-x-twitter"></i> 
+              </a>
+            </div>
+        
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#home" class="text-white hover:text-primary transition-colors font-medium">Home</a>
+            <a href="./about.html" class="text-white hover:text-primary transition-colors font-medium">About us</a>
+             <a href="#products" class="text-white hover:text-primary transition-colors font-medium">Projects</a>
+
+              <div class="logo mx-10">
+                 <img 
+                 src="./public/logo.png" 
+                 alt="hypeeid Logo" 
+                 style="height: 60px; width: 60px; border-radius: 50%; object-fit: cover; display: block;"
+    > 
+               </div>
+             <a href="" class="text-white hover:text-primary transition-colors font-medium">shop</a>
+          <a href="#blog" class="text-white hover:text-primary transition-colors font-medium">Blog</a>
+           <a href="#contact" class="text-white hover:text-primary transition-colors font-medium">contact</a>
+        </nav>
+        <button class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium hidden md:block">
+          Join Us
+        </button>
+        <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2">
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+      <nav class="flex flex-col px-4 py-4 gap-4">
+        <a href="#home" class="text-gray-700 hover:text-primary transition-colors font-medium">Home</a>
+      
+        <a href="#blog" class="text-gray-700 hover:text-primary transition-colors font-medium">Blog</a>
+        <a href="#membership" class="text-gray-700 hover:text-primary transition-colors font-medium">Membership</a>
+        <a href="#products" class="text-gray-700 hover:text-primary transition-colors font-medium">Products</a>
+        <a href="#about" class="text-gray-700 hover:text-primary transition-colors font-medium">About</a>
+        <button class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium w-full">
+          Join Us
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section with Background Image and Centered Text -->
+  <section id="home" class="hero-section relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat">
+    <div class="text-center text-white px-4 max-w-4xl mx-auto">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+        About us
+      </h1>
+  
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section with Categories -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">ABOUT THE HYPED EID COMMUNITY</h2>
+        <p class="text-lg text-gray-700 leading-relaxed max-w-4xl mx-auto">
+          Embracing the joy of the two most fabulous holidays in the Muslim calendar, we've decided it's time to give Eid the spotlight it truly deserves. Sure, we've always acknowledged Eid with snazzy outfits, delicious food, and a sprinkle of cash for the kiddos, but hey, there's a whole world of celebrations out there competing for attention—birthdays, Thanksgiving, Mother's Day, Father's Day, you name it. They may be flashy, but are they "Halal" fun?...Together, let's come up with ideas, share tips, and draw inspiration from each other.
+        </p>
+      </div>
+
+      <!-- Categories Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
+        <!-- Category 1: Eid Decorations -->
+        <div class="text-center p-6 about-animate">
+          <div class="bg-secondary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Eid Decorations</h3>
+        </div>
+
+        <!-- Category 2: Eid Gifts & Outfits -->
+        <div class="text-center p-6 about-animate">
+          <div class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 01-1.5 1.5H5.25a1.5 1.5 0 01-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 109.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1114.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Eid Gifts & Outfits</h3>
+        </div>
+
+        <!-- Category 3: Eid Food & Drinks -->
+        <div class="text-center p-6 about-animate">
+          <div class="bg-secondary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8.25v-1.5m0 1.5c-1.355 0-2.697.056-4.024.166C6.845 8.51 6 9.473 6 10.608v2.513m6-4.87c1.355 0 2.697.055 4.024.165C17.155 8.51 18 9.473 18 10.608v2.513m-3-4.87v-1.5m-6 1.5v-1.5m12 9.75l-1.5.75a3.354 3.354 0 01-3 0 3.354 3.354 0 00-3 0 3.354 3.354 0 01-3 0 3.354 3.354 0 00-3 0 3.354 3.354 0 01-3 0L3 16.5m15-3.38a48.474 48.474 0 00-6-.37c-2.032 0-4.034.125-6 .37m12 0c.39.049.777.102 1.163.16 1.07.16 1.837 1.094 1.837 2.175v5.17c0 .62-.504 1.124-1.125 1.124H4.125A1.125 1.125 0 013 20.625v-5.17c0-1.08.768-2.014 1.837-2.174A47.78 47.78 0 016 13.12M12.265 3.11a.375.375 0 11-.53 0L12 2.845l.265.265zm-3 0a.375.375 0 11-.53 0L9 2.845l.265.265zm6 0a.375.375 0 11-.53 0L15 2.845l.265.265z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Eid Food & Drinks</h3>
+        </div>
+
+        <!-- Category 4: Eid Parties and Games -->
+        <div class="text-center p-6 about-animate">
+          <div class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14.25 6.087c0-.355.186-.676.401-.959.221-.29.349-.634.349-1.003 0-1.036-1.007-1.875-2.25-1.875s-2.25.84-2.25 1.875c0 .369.128.713.349 1.003.215.283.401.604.401.959v0a.64.64 0 01-.657.643 48.39 48.39 0 01-4.163-.3c.186 1.613.293 3.25.315 4.907a.656.656 0 01-.658.663v0c-.355 0-.676-.186-.959-.401a1.647 1.647 0 00-1.003-.349c-1.036 0-1.875 1.007-1.875 2.25s.84 2.25 1.875 2.25c.369 0 .713-.128 1.003-.349.283-.215.604-.401.959-.401v0c.31 0 .555.26.532.57a48.039 48.039 0 01-.642 5.056c1.518.19 3.058.309 4.616.354a.64.64 0 00.657-.643v0c0-.355-.186-.676-.401-.959a1.647 1.647 0 01-.349-1.003c0-1.035 1.008-1.875 2.25-1.875 1.243 0 2.25.84 2.25 1.875 0 .369-.128.713-.349 1.003-.29.221-.634.349-1.003.349-1.035 0-1.875-1.007-1.875-2.25s.84-2.25 1.875-2.25c.37 0 .713.128 1.003.349.283.215.604.401.96.401v0a.656.656 0 00.658-.663 48.422 48.422 0 00-.37-5.36c-1.886.342-3.81.574-5.766.689a.578.578 0 01-.61-.58v0z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Eid Parties and Games</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Mission Section - Text left, Image right -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+        <!-- Text Content -->
+        <div class="about-animate">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">MISSION</h2>
+          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+            The Hyped Eid Community aims to create a vibrant, engaging, and inclusive Eid experience that instils a deep love and appreciation for Islam, fosters a strong sense of community, and empowers individuals to embrace their faith and cultural heritage.
+          </p>
+          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+            Enter our vibrant community on a mission! Our goal? To turn Eid into a spectacular occasion for both young and old. We're cranking up the Eid hype, making it THE celebration to look forward to.
+          </p>
+        </div>
+
+        <!-- Image -->
+        <div class="relative h-96 rounded-2xl overflow-hidden shadow-2xl about-animate">
+          <img src="./public/mission.png" alt="Mission - Community Gathering" class="w-full h-full object-cover">
+        </div>
+      </div>
+
+      <!-- Vision Section - Image left, Text right -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+        <!-- Image -->
+        <div class="relative h-96 rounded-2xl overflow-hidden shadow-2xl about-animate">
+          <img src="./public/vision.png" alt="Vision - Celebration" class="w-full h-full object-cover">
+        </div>
+
+        <!-- Text Content -->
+        <div class="about-animate">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">VISION</h2>
+          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+            We envision a world where Eid is celebrated with the same excitement, joy, and anticipation as any major holiday. A world where Muslim families create lasting memories, children grow up with a deep connection to their faith, and communities come together in unity and celebration.
+          </p>
+          <p class="text-lg text-gray-700 leading-relaxed">
+            Through innovative programs, engaging content, and collaborative initiatives, we're building a movement that transforms how Eid is experienced across the globe.
+          </p>
+        </div>
+      </div>
+
+      <!-- What We Do -->
+      <div class="mb-20">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 text-center mb-12">What We Do</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Activity 1 -->
+          <div class="text-center p-6 about-animate">
+            <div class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Community Building</h3>
+            <p class="text-gray-600 leading-relaxed">
+              We create spaces where Muslims from all backgrounds can connect, share experiences, and build lasting friendships.
+            </p>
+          </div>
+
+          <!-- Activity 2 -->
+          <div class="text-center p-6 about-animate">
+            <div class="bg-secondary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Educational Programs</h3>
+            <p class="text-gray-600 leading-relaxed">
+              We provide resources, workshops, and content that educate and inspire both children and adults about Islamic traditions.
+            </p>
+          </div>
+
+          <!-- Activity 3 -->
+          <div class="text-center p-6 about-animate">
+            <div class="bg-red-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Charitable Activities</h3>
+            <p class="text-gray-600 leading-relaxed">
+              We organize charitable initiatives that spread the Eid spirit and support those in need within our communities.
+            </p>
+          </div>
+        </div>
+      </div>
+</section>
+   
+<section class="py-20 bg-white w-full">
+  <div class="w-full px-6 lg:px-16 xl:px-24">
+
+<!-- #endregion -->
+
+ <!-- Meet the Founders Section -->
+      <section class="py-20 bg-white w-full">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900 text-center mb-16">MEET THE FOUNDERS</h2>
+          
+          <!-- Founder 1: Aisha Lawan Guba -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+            <!-- Text Content -->
+            <div class="about-animate">
+              <p class="text-lg text-gray-700 leading-relaxed mb-4">
+                Witnessing my vision come to life for my heart with Sippycups, fueled by the belief that Eid deserves the same hype and excitement! This community is a joyous platform for individuals and families with families alike to Eid unforgettable.
+              </p>
+              <p class="text-lg text-gray-700 leading-relaxed mb-4">
+                This is a vibrant space where families with families alike to Eid. The joy of celebrations is immeasurable. We are down ideas, tips, and inspiration. I am excited about the positive impact we can collectively make, turning Eid into a beacon of love and community.
+                
+              </p>
+              <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Aisha Lawan Guba,</h3>
+              <h4 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Founder and COO, The Hyped Eid Community</h6>
+            </div>
+
+            <!-- Image -->
+            <div class="relative h-96 rounded-2xl overflow-hidden shadow-2xl about-animate">
+              <img src="./public/aishalawan.png" alt="Aisha Lawan Guba - Founder" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <section class="py-16 bg-white">
+  <div class=" mx-auto px-6 text-center">
+    
+    <!-- Section Title -->
+    <h2 class="text-4xl font-extrabold text-gray-900 mb-4">
+      Meet the Team
+    </h2>
+    <p class="text-gray-600 mb-12 max-w-2xl mx-auto">
+      Our leadership team combines expertise, innovation, and dedication to drive success.
+    </p>
+
+    <!-- Team Grid -->
+    <div class="grid gap-10 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+      
+      <!-- Team Member -->
+      <div class="flex flex-col items-center">
+        <img src=""
+             alt="Team member"
+             class="w-32 h-32 rounded-full object-cover shadow-lg mb-4">
+        <h3 class="text-lg font-semibold text-gray-900">Name</h3>
+        <p class="text-sm text-gray-500">Chief Financial Officer</p>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img src="https://via.placeholder.com/300"
+             alt="Team member"
+             class="w-32 h-32 rounded-full object-cover shadow-lg mb-4">
+        <h3 class="text-lg font-semibold text-gray-900">Xxx</h3>
+        <p class="text-sm text-gray-500">Chief Marketing Officer</p>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img src="https://via.placeholder.com/300"
+             alt="Team member"
+             class="w-32 h-32 rounded-full object-cover shadow-lg mb-4">
+        <h3 class="text-lg font-semibold text-gray-900">Xxxx</h3>
+        <p class="text-sm text-gray-500">Webmaster</p>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img src="https://via.placeholder.com/300"
+             alt="Team member"
+             class="w-32 h-32 rounded-full object-cover shadow-lg mb-4">
+        <h3 class="text-lg font-semibold text-gray-900">Xxx</h3>
+        <p class="text-sm text-gray-500">Secretary</p>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img src="https://via.placeholder.com/300"
+             alt="Team member"
+             class="w-32 h-32 rounded-full object-cover shadow-lg mb-4">
+        <h3 class="text-lg font-semibold text-gray-900">Xxx</h3>
+        <p class="text-sm text-gray-500">Event Coordinator</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+  </div>
+</section>
+
+
+
+  <section>
+      <!-- Call to Action -->
+      <section class="relative w-full bg-gray-900">
+  <!-- Background Image -->
+  <div class="absolute inset-0">
+    <img
+      src="./public/about background.png"
+      alt="Community"
+      class="w-full h-full object-cover opacity-40"
+    />
+  </div>
+
+  <!-- Content -->
+  <div class="relative max-w-7xl mx-auto px-6 py-20">
+    <div class="max-w-2xl">
+      <p class="text-sm uppercase tracking-widest text-gray-300 mb-3">
+        Become a Member
+      </p>
+
+      <h2 class="text-4xl md:text-5xl font-extrabold text-white leading-tight mb-6">
+        Join us today to make a <br />
+        better community
+      </h2>
+
+      <a
+        href="#"
+        class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium w-full"
+      >
+        Join Now
+      </a>
+    </div>
+  </div>
+</section>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <!-- Brand -->
+        <div class="col-span-1 md:col-span-2">
+          <h3 class="text-2xl font-bold mb-4">The Hyped Eid Community</h3>
+          <p class="text-gray-400 mb-4">
+            Creating vibrant, engaging, and inclusive Eid experiences that bring communities together.
+          </p>
+          <div class="flex gap-4">
+            <a href="#" class="about-social-icon bg-gray-800 p-3 rounded-full hover:bg-primary transition-colors">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </a>
+            <a href="#" class="about-social-icon bg-gray-800 p-3 rounded-full hover:bg-primary transition-colors">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 4.875A2.625 2.625 0 109.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1114.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z" />
+              </svg>
+            </a>
+            <a href="#" class="about-social-icon bg-gray-800 p-3 rounded-full hover:bg-primary transition-colors">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+            <a href="#" class="about-social-icon bg-gray-800 p-3 rounded-full hover:bg-primary transition-colors">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+            <li><a href="index.html#goals" class="text-gray-400 hover:text-white transition-colors">Our Goals</a></li>
+            <li><a href="index.html#blog" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
+            <li><a href="index.html#membership" class="text-gray-400 hover:text-white transition-colors">Membership</a></li>
+            <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors">About</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
+          <ul class="space-y-2 text-gray-400">
+            <li>Email: info@hypedeid.com</li>
+            <li>Phone: +234 123 456 7890</li>
+            <li>Address: Lagos, Nigeria</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+        <p>&copy; 2025 The Hyped Eid Community. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
