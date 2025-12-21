@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HEC IlmQuest | The Hyped Eid Community</title>
+    <link rel="icon" href="./public/logo.png" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { poppins: ['Poppins', 'sans-serif'] },
+          colors: {
+            primary: '#B55A53',
+            'primary-dark': '#9A4C46',
+            secondary: '#E0ACAC',
+            'secondary-dark': '#C99898',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-white text-gray-800 font-poppins">
+
+   <!-- HEADER -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300 will-change-transform">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+                                                            
+        <!-- Social Icons -->
+        <div class="social-icons">
+          <a href="YOUR_FACEBOOK_LINK" target="_blank" class="icon facebook" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="YOUR_INSTAGRAM_LINK" target="_blank" class="icon instagram" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="YOUR_X_LINK" target="_blank" class="icon x" aria-label="X">
+            <i class="fab fa-x-twitter"></i>
+          </a>
+        </div>
+
+        <!-- Desktop Nav -->
+        <nav class="nav hidden md:flex items-center gap-8" aria-label="Primary">
+          <a href="./index.html" class="text-white hover:text-primary transition-colors font-medium">Home</a>
+          <a href="./about.html" class="text-white hover:text-primary transition-colors font-medium">About us</a>
+
+          <!-- Fixed: Projects should go to the projects page -->
+          <a href="projects.html" class="text-white hover:text-primary transition-colors font-medium">Projects</a>
+
+          <div class="logo mx-10">
+            <a href="#home" aria-label="Go to home">
+              <img
+                src="./public/logo.png"
+                alt="The Hyped Eid Community Logo"
+                style="height: 60px; width: 60px; border-radius: 50%; object-fit: cover; display: block;"
+              >
+            </a>
+          </div>
+
+          <a href="#products" class="text-white hover:text-primary transition-colors font-medium">Shop</a>
+          <a href="#blog" class="text-white hover:text-primary transition-colors font-medium">Blog</a>
+          <a href="#contact" class="text-white hover:text-primary transition-colors font-medium">Contact</a>
+        </nav>
+
+        <a href="#contact" class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium hidden md:inline-flex">
+          Join Us
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+      <nav class="flex flex-col px-4 py-4 gap-4" aria-label="Mobile">
+        <a href="index.html" class="text-gray-700 hover:text-primary transition-colors font-medium">Home</a>
+        <a href="about.html" class="text-gray-700 hover:text-primary transition-colors font-medium">About</a>
+        <a href="projects.html" class="text-gray-700 hover:text-primary transition-colors font-medium">Projects</a>
+        <a href="#blog" class="text-gray-700 hover:text-primary transition-colors font-medium">Blog</a>
+        <a href="#membership" class="text-gray-700 hover:text-primary transition-colors font-medium">Membership</a>
+        <a href="#products" class="text-gray-700 hover:text-primary transition-colors font-medium">Shop</a>
+        <a href="#contact" class="text-gray-700 hover:text-primary transition-colors font-medium">Contact</a>
+
+        <a href="#contact" class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium w-full text-center">
+          Join Us
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO (background set in HTML ✅) -->
+  <section
+    class="hero-section relative min-h-[70vh] flex items-center justify-center bg-cover bg-center bg-no-repeat overflow-hidden"
+    style="background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('./public/FEATURED 3.png');"
+  >
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-blob blob-3"></div>
+
+    <div class="text-center text-white px-4 max-w-4xl mx-auto relative z-10 pt-16">
+      <p class="text-secondary font-semibold tracking-wide uppercase">Project</p>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 leading-tight">
+        HEC IlmQuest
+      </h1>
+      <p class="text-lg md:text-xl text-gray-200 leading-relaxed">
+        Nurturing knowledge and faith through fun, healthy competition, and community connection.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <main class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+      <!-- Intro -->
+      <section class="animate-on-scroll">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+          Nurturing Knowledge and Faith Through Fun
+        </h2>
+
+        <div class="space-y-4 text-gray-700 leading-relaxed">
+          <p>
+            At The Hyped Eid Community, we believe in the transformative power of knowledge.
+            Our aim is to create an environment where learning about Islam isn't just enlightening,
+            but also exciting and enjoyable.
+          </p>
+          <p>
+            Through a range of engaging ilm (knowledge) gathering activities, we inspire people of all ages
+            to deepen their connection to their faith, build their understanding of Islam, and apply this knowledge
+            to improve their lives.
+          </p>
+        </div>
+      </section>
+
+      <!-- What we’ve done -->
+      <section class="animate-on-scroll">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
+          What We’ve Done So Far
+        </h2>
+
+        <div class="space-y-5">
+
+          <!-- 1 -->
+          <article class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 md:p-8">
+            <p class="text-secondary font-semibold text-sm uppercase tracking-wide">1</p>
+            <h3 class="text-xl md:text-2xl font-bold text-gray-900 mt-2">
+              Sahaba Contests – Discovering the Heroes of Islam
+            </h3>
+            <div class="mt-4 space-y-3 text-gray-700 leading-relaxed">
+              <p>
+                One of our favourite activities has been the Sahaba Contests. In this contest, we encouraged children
+                to talk about their favourite Sahabas (companions of the Prophet) and Sahabiyat (female companions).
+              </p>
+              <p>
+                It was a fantastic opportunity for them to learn about the lives of these incredible figures in Islamic history,
+                reflect on the lessons they taught us, and build personal admiration for their sacrifices and virtues.
+              </p>
+              <p class="font-semibold text-gray-900">
+                It wasn’t just about competition — it was about instilling pride and love for these role models.
+              </p>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 md:p-8">
+            <p class="text-secondary font-semibold text-sm uppercase tracking-wide">2</p>
+            <h3 class="text-xl md:text-2xl font-bold text-gray-900 mt-2">
+              Wealth and Worship Seminar – Building Halal Wealth in Today’s World
+            </h3>
+            <div class="mt-4 space-y-3 text-gray-700 leading-relaxed">
+              <p>
+                In our Wealth and Worship Seminar, we brought together Muslim business owners and community members to discuss
+                how to earn wealth in a halal (permissible) way — while staying true to Islamic values.
+              </p>
+              <p>
+                We focused on practical guidance: avoiding unethical business practices, understanding barakah (blessings) in work,
+                and aligning wealth-building with Islamic principles.
+              </p>
+              <p class="font-semibold text-gray-900">
+                Many found it eye-opening to see how entrepreneurship and faith can grow side by side.
+              </p>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 md:p-8">
+            <p class="text-secondary font-semibold text-sm uppercase tracking-wide">3</p>
+            <h3 class="text-xl md:text-2xl font-bold text-gray-900 mt-2">
+              Potluck &amp; Dhul-Hijjah Reflection – Sharing Food, Sharing Faith
+            </h3>
+            <div class="mt-4 space-y-3 text-gray-700 leading-relaxed">
+              <p>
+                One of the most heartwarming gatherings we’ve organised was a Potluck &amp; Dhul-Hijjah (1445) Reflection event.
+                Community members brought dishes to share, creating a vibrant atmosphere of togetherness and gratitude.
+              </p>
+              <p>
+                Beyond the food, we reflected on the virtues of Dhul-Hijjah — the first ten days, fasting, and the Hajj pilgrimage —
+                in a relaxed, social setting.
+              </p>
+              <p class="font-semibold text-gray-900">
+                A reminder: learning doesn’t always have to be formal — it can happen through connection.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Healthy competition -->
+      <section class="animate-on-scroll">
+        <div class="bg-primary/5 border border-primary/15 rounded-2xl p-6 md:p-8">
+          <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
+            Healthy Competition to Spark Growth
+          </h2>
+          <p class="text-gray-700 leading-relaxed">
+            We believe healthy competition is a powerful motivator. By bringing excitement and a sense of achievement
+            to our learning activities, we make sure knowledge isn’t just gained — it’s celebrated.
+          </p>
+          <p class="text-gray-700 leading-relaxed mt-4">
+            Whether it’s quizzes, presentations, or friendly challenges, we encourage participants to push themselves —
+            but the goal isn’t just winning. It’s growing together, strengthening bonds, and becoming better through shared experiences.
+          </p>
+        </div>
+      </section>
+
+      <!-- What’s next -->
+      <section class="animate-on-scroll">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+          What’s Coming Up Next?
+        </h2>
+        <div class="space-y-4 text-gray-700 leading-relaxed">
+          <p>
+            This is just the beginning. We have more exciting activities lined up — from training workshops blending Islamic ethics
+            with professional development, to deep dives into the teachings of the Quran and Sunnah.
+          </p>
+          <p>
+            We’ll keep selecting themes that are relevant and thought-provoking so our community can keep learning and growing together.
+            We can’t wait for you to join us along the way.
+          </p>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="animate-on-scroll">
+        <div class="bg-gray-900 text-white rounded-2xl p-6 md:p-8">
+          <h2 class="text-2xl md:text-3xl font-bold mb-3">Join the Quest for Ilm!</h2>
+          <p class="text-gray-200 leading-relaxed">
+            Whether you’re a parent inspiring your child with stories of the Sahaba, a business owner eager to build halal wealth,
+            or someone simply looking to learn in a fun, faith-filled way — The Hyped Eid Community has something for you.
+          </p>
+          <p class="text-gray-300 leading-relaxed mt-3">
+            Follow us on social media for updates on upcoming events, workshops, and activities.
+          </p>
+
+          <div class="mt-6 flex flex-col sm:flex-row gap-3">
+            <a href="index.html#contact"
+               class="inline-flex items-center justify-center bg-primary text-white px-6 py-3 rounded-full font-semibold hover:bg-primary-dark transition-colors">
+              Get Updates / Contact →
+            </a>
+            <a href="projects.html"
+               class="inline-flex items-center justify-center bg-white/10 border border-white/20 text-white px-6 py-3 rounded-full font-semibold hover:bg-white/15 transition-colors">
+              Back to Projects
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="bg-gray-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div>
+          <h3 class="text-2xl font-bold mb-4">The Hyped Eid Community</h3>
+          <p class="text-gray-400 mb-6 max-w-md">
+            Creating vibrant Eid experiences for the whole community. Join us and be part of something greater.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-3">
+            <li><a href="index.html#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+            <li><a href="index.html#about" class="text-gray-400 hover:text-white transition-colors">About</a></li>
+            <li><a href="projects.html" class="text-gray-400 hover:text-white transition-colors">Projects</a></li>
+            <li><a href="index.html#blog" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
+          <ul class="space-y-3">
+            <li class="text-gray-400">09099604008</li>
+            <li class="text-gray-400">08107115080</li>
+            <li class="text-gray-400">info@hypedeid.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+        <p>&copy; 2025 The Hyped Eid Community. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eid Food Share | The Hyped Eid Community</title>
+       <link rel="icon" href="./public/logo.png" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { 'poppins': ['Poppins', 'sans-serif'] },
+          colors: {
+            'primary': '#B55A53',
+            'primary-dark': '#9A4C46',
+            'secondary': '#E0ACAC',
+            'secondary-dark': '#C99898',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-white text-gray-800 font-poppins">
+
+  <!-- HEADER -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300 will-change-transform">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <div class="social-icons">
+          <a href="YOUR_FACEBOOK_LINK" target="_blank" class="icon facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="YOUR_INSTAGRAM_LINK" target="_blank" class="icon instagram"><i class="fab fa-instagram"></i></a>
+          <a href="YOUR_X_LINK" target="_blank" class="icon x"><i class="fab fa-x-twitter"></i></a>
+        </div>
+
+        <nav class="nav hidden md:flex items-center gap-8">
+          <a href="index.html#home" class="text-white hover:text-primary transition-colors font-medium">Home</a>
+          <a href="index.html#about" class="text-white hover:text-primary transition-colors font-medium">About us</a>
+          <a href="projects.html" class="text-white hover:text-primary transition-colors font-semibold">Projects</a>
+
+          <div class="logo mx-10">
+            <img src="./public/logo.png" alt="hypeeid Logo"
+                 style="height: 60px; width: 60px; border-radius: 50%; object-fit: cover; display: block;">
+          </div>
+
+          <a href="index.html#products" class="text-white hover:text-primary transition-colors font-medium">Shop</a>
+          <a href="index.html#blog" class="text-white hover:text-primary transition-colors font-medium">Blog</a>
+          <a href="index.html#contact" class="text-white hover:text-primary transition-colors font-medium">contact</a>
+        </nav>
+
+        <button class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium hidden md:block">
+          Join Us
+        </button>
+
+        <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Open menu">
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+      <nav class="flex flex-col px-4 py-4 gap-4">
+        <a href="index.html#home" class="text-gray-700 hover:text-primary transition-colors font-medium">Home</a>
+        <a href="index.html#about" class="text-gray-700 hover:text-primary transition-colors font-medium">About</a>
+        <a href="projects.html" class="text-gray-700 hover:text-primary transition-colors font-semibold">Projects</a>
+        <a href="index.html#blog" class="text-gray-700 hover:text-primary transition-colors font-medium">Blog</a>
+        <a href="index.html#products" class="text-gray-700 hover:text-primary transition-colors font-medium">Products</a>
+        <a href="index.html#contact" class="text-gray-700 hover:text-primary transition-colors font-medium">Contact</a>
+        <button class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium w-full">
+          Join Us
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO (background set in HTML ✅) -->
+  <section
+    class="hero-section relative min-h-[70vh] flex items-center justify-center bg-cover bg-center bg-no-repeat overflow-hidden"
+    style="background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('./public/FEATURED 3.png');"
+  >
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-blob blob-3"></div>
+
+    <div class="text-center text-white px-4 max-w-4xl mx-auto relative z-10 pt-16">
+      <p class="text-secondary font-semibold tracking-wide uppercase">Project</p>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 leading-tight">
+        Eid Food Share
+      </h1>
+      <p class="text-lg md:text-xl text-gray-200 leading-relaxed">
+        Spreading joy through food — warm meals, raw essentials, and community compassion.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <main class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+      <!-- Intro -->
+      <section class="animate-on-scroll">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+          Spreading Joy Through Food
+        </h2>
+
+        <div class="space-y-4 text-gray-700 leading-relaxed">
+          <p>
+            At The Hyped Eid Community (HEC), Eid isn't just a celebration — it’s an opportunity to share, connect,
+            and uplift those around us. Since 2022, we’ve proudly partnered with amazing vendors and generous donors
+            to bring warm, delicious meals and raw food essentials to families who need it most.
+          </p>
+          <p>
+            What started as a small gesture has grown into a community-powered movement of compassion and care.
+          </p>
+        </div>
+      </section>
+
+      <!-- Journey timeline -->
+      <section class="animate-on-scroll">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
+          Our Journey So Far
+        </h2>
+
+        <div class="space-y-4">
+          <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+            <p class="text-sm font-semibold text-secondary">2022</p>
+            <p class="text-gray-900 font-bold text-xl mt-2">150 plates</p>
+            <p class="text-gray-700 mt-2 leading-relaxed">
+              We launched our first Eid Day food drive, sharing 150 plates of cooked meals with those in need.
+              It was heartfelt, humbling, and the beginning of something special.
+            </p>
+          </div>
+
+          <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+            <p class="text-sm font-semibold text-secondary">2023</p>
+            <p class="text-gray-900 font-bold text-xl mt-2">200 people</p>
+            <p class="text-gray-700 mt-2 leading-relaxed">
+              With growing support, we reached 200 people with hot meals and began including raw food packs for families
+              to cook and celebrate at home.
+            </p>
+          </div>
+
+          <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+            <p class="text-sm font-semibold text-secondary">2024</p>
+            <p class="text-gray-900 font-bold text-xl mt-2">230 people</p>
+            <p class="text-gray-700 mt-2 leading-relaxed">
+              Our momentum continued as we fed 230 people on Eid Day, reinforcing our commitment to serve more families
+              with dignity and warmth.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2025 Goal -->
+      <section class="animate-on-scroll">
+        <div class="bg-primary/5 border border-primary/15 rounded-2xl p-6 md:p-8">
+          <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
+            2025: A New Goal, A Bigger Impact
+          </h2>
+
+          <p class="text-gray-700 leading-relaxed">
+            This year, our hearts are set on feeding <span class="font-semibold text-gray-900">300 people</span> on Eid Day.
+            It’s our most ambitious goal yet, and with your continued support, we believe it’s possible.
+          </p>
+
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="rounded-2xl bg-white border border-gray-100 p-5">
+              <p class="text-sm font-semibold text-secondary">Goal</p>
+              <p class="text-3xl font-bold text-gray-900 mt-2">300</p>
+              <p class="text-gray-600 mt-1">people on Eid Day</p>
+            </div>
+            <div class="rounded-2xl bg-white border border-gray-100 p-5">
+              <p class="text-sm font-semibold text-secondary">Meaning</p>
+              <p class="text-gray-900 font-bold text-lg mt-2">Hope</p>
+              <p class="text-gray-600 mt-1">love & unity</p>
+            </div>
+            <div class="rounded-2xl bg-white border border-gray-100 p-5">
+              <p class="text-sm font-semibold text-secondary">Community</p>
+              <p class="text-gray-900 font-bold text-lg mt-2">Vendors</p>
+              <p class="text-gray-600 mt-1">donors & volunteers</p>
+            </div>
+          </div>
+
+          <p class="text-gray-700 leading-relaxed mt-6">
+            Every plate served is more than a meal — it’s a message of hope, love, and unity.
+            Whether you're a vendor, donor, or volunteer, you are part of this beautiful mission.
+            Together, we’re making Eid meaningful for every heart and every home.
+          </p>
+        </div>
+      </section>
+
+      <!-- Call to action -->
+      <section class="animate-on-scroll">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+          Want to support this year’s food drive?
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="rounded-2xl bg-gray-50 border border-gray-100 p-6">
+            <p class="font-bold text-gray-900">Donate</p>
+            <p class="text-gray-600 mt-2">Support meals and raw food packs.</p>
+          </div>
+          <div class="rounded-2xl bg-gray-50 border border-gray-100 p-6">
+            <p class="font-bold text-gray-900">Partner</p>
+            <p class="text-gray-600 mt-2">Join as a vendor or sponsor.</p>
+          </div>
+          <div class="rounded-2xl bg-gray-50 border border-gray-100 p-6">
+            <p class="font-bold text-gray-900">Volunteer</p>
+            <p class="text-gray-600 mt-2">Help with distribution and logistics.</p>
+          </div>
+        </div>
+
+        <div class="mt-8 bg-gray-900 text-white rounded-2xl p-6 md:p-8">
+          <p class="text-gray-200 leading-relaxed">
+            Reach out to us to donate, partner, or volunteer. Let’s make Eid 2025 unforgettable for all the right reasons.
+          </p>
+          <p class="text-gray-300 mt-4">With love and gratitude,</p>
+          <p class="text-gray-200 font-semibold mt-1">The Hyped Eid Community Team</p>
+
+          <div class="mt-6 flex flex-col sm:flex-row gap-3">
+            <a href="index.html#contact"
+               class="inline-flex items-center justify-center bg-primary text-white px-6 py-3 rounded-full font-semibold hover:bg-primary-dark transition-colors">
+              Contact to Support →
+            </a>
+
+            <a href="projects.html"
+               class="inline-flex items-center justify-center bg-white/10 border border-white/20 text-white px-6 py-3 rounded-full font-semibold hover:bg-white/15 transition-colors">
+              Back to Projects
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="bg-gray-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div>
+          <h3 class="text-2xl font-bold mb-4">The Hyped Eid Community</h3>
+          <p class="text-gray-400 mb-6 max-w-md">
+            Creating vibrant Eid experiences for the whole community. Join us and be part of something greater.
+          </p>
+          <div class="flex gap-4">
+            <a href="https://www.instagram.com/the.hypedeid/" target="_blank" rel="noopener noreferrer"
+               class="social-icon w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073z"/>
+                <circle cx="12" cy="12" r="3.5"/>
+                <circle cx="18.5" cy="5.5" r="1.5"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-3">
+            <li><a href="index.html#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+            <li><a href="index.html#about" class="text-gray-400 hover:text-white transition-colors">About</a></li>
+            <li><a href="projects.html" class="text-gray-400 hover:text-white transition-colors">Projects</a></li>
+            <li><a href="index.html#blog" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
+          <ul class="space-y-3">
+            <li class="flex items-center gap-3 text-gray-400"><span>09099604008</span></li>
+            <li class="flex items-center gap-3 text-gray-400"><span>08107115080</span></li>
+            <li class="flex items-center gap-3 text-gray-400"><span>info@hypedeid.com</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+        <p>&copy; 2025 The Hyped Eid Community. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

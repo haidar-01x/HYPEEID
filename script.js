@@ -1,158 +1,207 @@
-// Mobile Menu Toggle
-const mobileMenuBtn = document.getElementById("mobile-menu-btn")
-const mobileMenu = document.getElementById("mobile-menu")
+/**
+ * script.js — Global site behavior
+ * Works for:
+ * - Home page (sections, scroll spy, animations)
+ * - Project pages (fixes hidden content by revealing .animate-on-scroll)
+ * - Any page with .hero-section + header
+ *
+ * Assumptions (based on your CSS):
+ * - Elements using .animate-on-scroll are hidden by default
+ * - Adding .visible shows them (opacity/transform transition)
+ * - Header uses: .scrolled-nav, .nav-shadow, .nav-hidden
+ */
 
-mobileMenuBtn.addEventListener("click", () => {
-  mobileMenu.classList.toggle("hidden")
-  mobileMenuBtn.classList.toggle("active")
+(() => {
+  "use strict";
 
-  // Animate hamburger icon
-  const spans = mobileMenuBtn.querySelectorAll("span")
-  spans.forEach((span) => span.classList.toggle("bg-primary"))
-})
+  const prefersReducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches ?? false;
 
-// Close mobile menu when clicking a link
-document.querySelectorAll("#mobile-menu a").forEach((link) => {
-  link.addEventListener("click", () => {
-    mobileMenu.classList.add("hidden")
-    mobileMenuBtn.classList.remove("active")
-  })
-})
+  // ----------------------------
+  // Utilities
+  // ----------------------------
+  const qs = (sel, root = document) => root.querySelector(sel);
+  const qsa = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 
-// Header scroll effect
-const header = document.querySelector("header")
-let lastScroll = 0
+  const onReady = (fn) => {
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fn, { once: true });
+    else fn();
+  };
 
-window.addEventListener("scroll", () => {
-  const currentScroll = window.pageYOffset
+  // rAF throttle for scroll handlers (performance)
+  const rafThrottle = (fn) => {
+    let ticking = false;
+    return (...args) => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        ticking = false;
+        fn(...args);
+      });
+    };
+  };
 
-  if (currentScroll > 100) {
-    header.classList.add("shadow-lg")
-    header.classList.remove("shadow-sm")
-  } else {
-    header.classList.add("shadow-sm")
-    header.classList.remove("shadow-lg")
+  // ----------------------------
+  // Mobile menu
+  // ----------------------------
+  function initMobileMenu() {
+    const btn = qs("#mobile-menu-btn");
+    const menu = qs("#mobile-menu");
+    if (!btn || !menu) return;
+
+    const setOpen = (open) => {
+      menu.classList.toggle("hidden", !open);
+      btn.classList.toggle("active", open);
+
+      // Animate hamburger lines to primary color (your existing behavior)
+      const spans = qsa("span", btn);
+      spans.forEach((s) => s.classList.toggle("bg-primary", open));
+    };
+
+    btn.addEventListener("click", () => {
+      const isHidden = menu.classList.contains("hidden");
+      setOpen(isHidden);
+    });
+
+    // Close when clicking a link inside the mobile menu
+    qsa("a", menu).forEach((a) => {
+      a.addEventListener("click", () => setOpen(false));
+    });
+
+    // Optional: close on ESC
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") setOpen(false);
+    });
   }
 
-  lastScroll = currentScroll
-})
+  // ----------------------------
+  // Header scroll behavior
+  // ----------------------------
+  function initHeaderScroll() {
+    const header = qs("header");
+    if (!header) return;
 
-// Active navigation link on scroll
-const sections = document.querySelectorAll("section[id]")
-const navItems = document.querySelectorAll("nav a")
+    const hero = qs(".hero-section");
+    const heroHeight = hero?.offsetHeight || 500;
 
-window.addEventListener("scroll", () => {
-  let current = ""
+    let lastY = window.scrollY;
 
-  sections.forEach((section) => {
-    const sectionTop = section.offsetTop - 150
-    const sectionHeight = section.clientHeight
+    const handle = rafThrottle(() => {
+      const y = window.scrollY;
 
-    if (window.pageYOffset >= sectionTop) {
-      current = section.getAttribute("id")
-    }
-  })
+      const beyondHero = y > heroHeight - 80;
+      const scrollingDown = y > lastY;
 
-  navItems.forEach((item) => {
-    item.classList.remove("text-primary", "font-semibold")
-    if (item.getAttribute("href") === `#${current}`) {
-      item.classList.add("text-primary", "font-semibold")
-    }
-  })
-})
-document.addEventListener('DOMContentLoaded', () => {
-    const header = document.querySelector('header');
-    
-    // Adjust this value based on your hero section's height.
-    const scrollThreshold = 500; 
+      header.classList.toggle("scrolled-nav", beyondHero);
+      header.classList.toggle("nav-shadow", y > 60);
+      header.classList.toggle("nav-hidden", scrollingDown && y > 180);
 
-    let lastScrollY = window.scrollY;
-    let isHidden = false;
+      lastY = y;
+    });
 
-    function handleScroll() {
-        const currentScrollY = window.scrollY;
+    window.addEventListener("scroll", handle, { passive: true });
+    handle();
+  }
 
-        if (currentScrollY > scrollThreshold) {
-            
-            if (currentScrollY > lastScrollY && !isHidden) {
-                // Scrolling DOWN: Hide header
-                header.style.transform = 'translateY(-100%)';
-                isHidden = true;
-            } else if (currentScrollY < lastScrollY && isHidden) {
-                // Scrolling UP: Show header with pink background
-                header.style.transform = 'translateY(0)';
-                header.classList.add('scrolled-nav');
-                isHidden = false;
-            }
+  // ----------------------------
+  // Smooth scroll (same-page anchors only)
+  // ----------------------------
+  function initSmoothScroll() {
+    qsa('a[href^="#"]').forEach((a) => {
+      a.addEventListener("click", (e) => {
+        const href = a.getAttribute("href");
+        if (!href || href === "#") return;
 
-        } else {
-            // Top section: Transparent and visible
-            header.style.transform = 'translateY(0)';
-            header.classList.remove('scrolled-nav');
-            isHidden = false;
+        const target = qs(href);
+        if (!target) return;
+
+        e.preventDefault();
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+  }
+
+  // ----------------------------
+  // Scroll spy (only for #hash links present on the same page)
+  // ----------------------------
+  function initScrollSpy() {
+    const sectionEls = qsa("section[id]");
+    const navHashLinks = qsa('nav a[href^="#"]'); // only pure hash links
+
+    if (!sectionEls.length || !navHashLinks.length) return;
+
+    const handle = rafThrottle(() => {
+      let currentId = "";
+
+      for (const section of sectionEls) {
+        const top = section.offsetTop - 150;
+        if (window.pageYOffset >= top) currentId = section.id;
+      }
+
+      navHashLinks.forEach((link) => {
+        link.classList.remove("text-primary", "font-semibold");
+        if (link.getAttribute("href") === `#${currentId}`) {
+          link.classList.add("text-primary", "font-semibold");
         }
+      });
+    });
 
-        lastScrollY = currentScrollY;
-    }
-
-    window.addEventListener('scroll', handleScroll);
-});
-
-// Smooth scroll for anchor links
-document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-  anchor.addEventListener("click", function (e) {
-    e.preventDefault()
-    const target = document.querySelector(this.getAttribute("href"))
-
-    if (target) {
-      target.scrollIntoView({
-        behavior: "smooth",
-        block: "start",
-      })
-    }
-  })
-})
-
-// Intersection Observer for scroll animations
-const observerOptions = {
-  threshold: 0.1,
-  rootMargin: "0px 0px -50px 0px",
-}
-
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.style.opacity = "1"
-      entry.target.style.transform = "translateY(0)"
-      entry.target.classList.add("visible")
-    }
-  })
-}, observerOptions)
-
-// Add animation to cards and elements on page load
-document.addEventListener("DOMContentLoaded", () => {
-  // Select all animatable elements
-  const animatableElements = document.querySelectorAll(
-    "#goals > div > div.grid > div, " + // Goal cards
-      "#blog article, " + // Blog cards
-      "#products > div > div.grid > div, " + // Product cards
-      "#testimonials > div > div.grid > div, " + // Testimonial cards
-      "#membership > div > div.grid > div:last-child > div", // Membership cards
-  )
-
-  animatableElements.forEach((el, index) => {
-    el.style.opacity = "0"
-    el.style.transform = "translateY(30px)"
-    el.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s`
-    observer.observe(el)
-  })
-})
-
-// Parallax effect for hero section (subtle)
-window.addEventListener("scroll", () => {
-  const hero = document.querySelector(".hero-section")
-  if (hero) {
-    const scrolled = window.pageYOffset
-    hero.style.backgroundPositionY = scrolled * 0.5 + "px"
+    window.addEventListener("scroll", handle, { passive: true });
+    handle();
   }
-})
+
+  // ----------------------------
+  // Reveal animations (FIXES project pages)
+  // ----------------------------
+  function initRevealAnimations() {
+    const animatable = qsa(".animate-on-scroll");
+    if (!animatable.length) return;
+
+    // If reduced motion or no IO support, show everything immediately.
+    if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+      animatable.forEach((el) => el.classList.add("visible"));
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -60px 0px" }
+    );
+
+    animatable.forEach((el) => observer.observe(el));
+  }
+
+  // ----------------------------
+  // Hero parallax (subtle)
+  // ----------------------------
+  function initHeroParallax() {
+    if (prefersReducedMotion) return;
+
+    const hero = qs(".hero-section");
+    if (!hero) return;
+
+    const handle = rafThrottle(() => {
+      hero.style.backgroundPositionY = `${window.pageYOffset * 0.5}px`;
+    });
+
+    window.addEventListener("scroll", handle, { passive: true });
+    handle();
+  }
+
+  // ----------------------------
+  // Boot
+  // ----------------------------
+  onReady(() => {
+    initMobileMenu();
+    initHeaderScroll();
+    initSmoothScroll();
+    initScrollSpy();
+    initRevealAnimations();
+    initHeroParallax();
+  });
+})();

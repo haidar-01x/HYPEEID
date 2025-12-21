@@ -4,39 +4,116 @@
    *//* --- NEW CSS FOR SCROLL EFFECT --- */
 
 /* Style for when the header is scrolled down */
-.scrolled-nav {
-    background-color: #ffe0e6 !important; /* light pink */
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-}
-
-/* Link color change on light pink background */
-.scrolled-nav .nav a {
-    color: #333 !important;
-}
-
-/* Social icon colors change on light pink background */
-.scrolled-nav .social-icons .icon {
-    border-color: #333;
-}
-.scrolled-nav .social-icons .icon i {
-    color: #333;
-}
-.scrolled-nav .social-icons .instagram {
-    background-color: #faacbe;
-    border-color: #faacbe;
-}
-
-/* Mobile menu button lines change color */
-.scrolled-nav #mobile-menu-btn span {
-    background-color: #333 !important;
-}
-
 * {
   font-family: "Poppins", sans-serif;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
+
+body {
+  background-color: #ffffff;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+header {
+  backdrop-filter: blur(10px);
+}
+
+.hero-blob {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.55;
+  mix-blend-mode: screen;
+  animation: floaty 12s ease-in-out infinite alternate;
+}
+
+.blob-1 {
+  background: #e0acac;
+  top: 12%;
+  left: 8%;
+}
+
+.blob-2 {
+  background: #b55a53;
+  top: 55%;
+  right: 6%;
+  animation-delay: 2s;
+}
+
+.blob-3 {
+  background: #9a4c46;
+  bottom: -6%;
+  left: 30%;
+  animation-delay: 4s;
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 26px;
+  height: 46px;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 16px;
+  opacity: 0.8;
+  animation: pulse 2.4s ease-in-out infinite;
+}
+
+.scroll-cue::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  background: #ffffff;
+  border-radius: 50%;
+  animation: scroll-dot 1.8s ease-in-out infinite;
+}
+
+.nav a {
+  letter-spacing: 0.01em;
+}
+
+.scrolled-nav {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+}
+
+.scrolled-nav .nav a {
+  color: #111827 !important;
+}
+
+.scrolled-nav .social-icons .icon {
+  border-color: #111827;
+}
+.scrolled-nav .social-icons .icon i {
+  color: #111827;
+}
+.scrolled-nav #mobile-menu-btn span {
+  background-color: #111827 !important;
+}
+
+.nav-hidden {
+  transform: translateY(-110%);
+}
+
+.nav-shadow {
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.button-glow {
+  box-shadow: 0 0 0 0 rgba(224, 172, 172, 0.45);
+  animation: glow 2.6s ease-in-out infinite;
+}
+
 .social-icons {
     display: flex;
     gap: 10px;
@@ -60,9 +137,8 @@
 
 /* Facebook: Transparent fill, white border/icon */
 .social-icons .facebook {
-    background-color: transparent;
-    background-color:#1877F2;
-     border-color: #1877F2:
+    background-color: #1877F2;
+    border-color: #1877F2;
 }
 
 /* Instagram: Pink fill, matching border */
@@ -86,16 +162,39 @@ html {
    =========================== */
 .hero-section {
   background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-    url("./public/NO.\ 1.jpg");
-}
-/* ===========================
-   Hero Section Background
-   =========================== */
-.herro-section {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-    url("./public/about\ background.png");
+    url("./public/NO. 1.jpg");
+  background-attachment: fixed;
+  position: relative;
 }
 
+@media (max-width: 1024px) {
+  .hero-section {
+    background-attachment: scroll;
+  }
+}
+
+@keyframes floaty {
+  0% { transform: translateY(0) translateX(0) scale(1); }
+  50% { transform: translateY(-12px) translateX(8px) scale(1.04); }
+  100% { transform: translateY(12px) translateX(-10px) scale(1.02); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.7; transform: translateX(-50%) scale(1); }
+  50% { opacity: 1; transform: translateX(-50%) scale(1.05); }
+}
+
+@keyframes scroll-dot {
+  0% { transform: translate(-50%, 0); opacity: 0.8; }
+  70% { transform: translate(-50%, 12px); opacity: 0; }
+  100% { transform: translate(-50%, 0); opacity: 0; }
+}
+
+@keyframes glow {
+  0% { box-shadow: 0 0 0 0 rgba(224, 172, 172, 0.45); }
+  70% { box-shadow: 0 0 0 16px rgba(224, 172, 172, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(224, 172, 172, 0); }
+}
 
 /* ===========================
    Custom Scrollbar
@@ -256,69 +355,6 @@ button:focus {
     font-size: 1rem;
   }
 }
-/* ===========================
-   FULL WIDTH LAYOUT FIX
-   (NO CLASS OR ID CHANGES)
-   =========================== */
-
-/* Ensure full viewport width */
-html, body {
-  width: 100%;
-  margin: 0;
-  padding: 0;
-  overflow-x: hidden;
-}
-
-/* Force all sections to span full width */
-section {
-  width: 100%;
-  max-width: 100%;
-}
-
-/* Fix sections that appear centered with white sides */
-section > * {
-  max-width: 100%;
-}
-
-/* Common wrapper fixes (in case you used any of these) */
-.container,
-.wrapper,
-.content,
-.main,
-.inner,
-.page {
-  max-width: 100%;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-/* Fix hero section width */
-.hero-section {
-  width: 100%;
-  max-width: 100%;
-  background-size: cover;
-  background-position: center;
-}
-
-/* Fix CTA / Join sections width */
-.cta-section,
-.join-section {
-  width: 100%;
-  max-width: 100%;
-}
-
-/* Team section width fix */
-.team-section {
-  width: 100%;
-  max-width: 100%;
-}
-
-/* Remove accidental horizontal padding causing gaps */
-section {
-  padding-left: 0;
-  padding-right: 0;
-}
-
 
 /* ===========================
    Print Styles

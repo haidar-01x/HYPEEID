@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HEC Mania (Kids) | The Hyped Eid Community</title>
+    <link rel="icon" href="./public/logo.png" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/x-icon" href="./public/logo.png">    
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { 'poppins': ['Poppins', 'sans-serif'] },
+          colors: {
+            'primary': '#B55A53',
+            'primary-dark': '#9A4C46',
+            'secondary': '#E0ACAC',
+            'secondary-dark': '#C99898',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-white text-gray-800 font-poppins">
+
+   <!-- HEADER -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300 will-change-transform">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+                                                            
+        <!-- Social Icons -->
+        <div class="social-icons">
+          <a href="YOUR_FACEBOOK_LINK" target="_blank" class="icon facebook" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="YOUR_INSTAGRAM_LINK" target="_blank" class="icon instagram" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="YOUR_X_LINK" target="_blank" class="icon x" aria-label="X">
+            <i class="fab fa-x-twitter"></i>
+          </a>
+        </div>
+
+        <!-- Desktop Nav -->
+        <nav class="nav hidden md:flex items-center gap-8" aria-label="Primary">
+          <a href="./index.html" class="text-white hover:text-primary transition-colors font-medium">Home</a>
+          <a href="./about.html" class="text-white hover:text-primary transition-colors font-medium">About us</a>
+
+          <!-- Fixed: Projects should go to the projects page -->
+          <a href="projects.html" class="text-white hover:text-primary transition-colors font-medium">Projects</a>
+
+          <div class="logo mx-10">
+            <a href="#home" aria-label="Go to home">
+              <img
+                src="./public/logo.png"
+                alt="The Hyped Eid Community Logo"
+                style="height: 60px; width: 60px; border-radius: 50%; object-fit: cover; display: block;"
+              >
+            </a>
+          </div>
+
+          <a href="#products" class="text-white hover:text-primary transition-colors font-medium">Shop</a>
+          <a href="#blog" class="text-white hover:text-primary transition-colors font-medium">Blog</a>
+          <a href="#contact" class="text-white hover:text-primary transition-colors font-medium">Contact</a>
+        </nav>
+
+        <a href="#contact" class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium hidden md:inline-flex">
+          Join Us
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+      <nav class="flex flex-col px-4 py-4 gap-4" aria-label="Mobile">
+        <a href="index.html" class="text-gray-700 hover:text-primary transition-colors font-medium">Home</a>
+        <a href="about.html" class="text-gray-700 hover:text-primary transition-colors font-medium">About</a>
+        <a href="projects.html" class="text-gray-700 hover:text-primary transition-colors font-medium">Projects</a>
+        <a href="#blog" class="text-gray-700 hover:text-primary transition-colors font-medium">Blog</a>
+        <a href="#membership" class="text-gray-700 hover:text-primary transition-colors font-medium">Membership</a>
+        <a href="#products" class="text-gray-700 hover:text-primary transition-colors font-medium">Shop</a>
+        <a href="#contact" class="text-gray-700 hover:text-primary transition-colors font-medium">Contact</a>
+
+        <a href="#contact" class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium w-full text-center">
+          Join Us
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO (background controlled in HTML ✅) -->
+  <section
+    class="hero-section relative min-h-[70vh] flex items-center justify-center bg-cover bg-center bg-no-repeat overflow-hidden"
+    style="background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('./public/FEATURED 1.png');"
+  >
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-blob blob-3"></div>
+
+    <div class="text-center text-white px-4 max-w-4xl mx-auto relative z-10 pt-16">
+      <p class="text-secondary font-semibold tracking-wide uppercase">Project</p>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 leading-tight">
+        HEC Mania (Kids)
+      </h1>
+      <p class="text-lg md:text-xl text-gray-200 leading-relaxed">
+        Little Hands, Big Intentions — helping children prepare for Ramadan with joy and purpose.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <main class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+      <!-- Intro -->
+      <section class="animate-on-scroll">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+          How it started
+        </h2>
+        <div class="space-y-4 text-gray-700 leading-relaxed">
+          <p>
+            I still remember the first time we hosted our Ramadan prep day for kids — it was 2023, and I was just hoping
+            a few families would show up. We ended the day with <span class="font-semibold text-gray-900">29 beautiful little souls</span>,
+            aged 3 to 15, their hands sticky with cookie icing and their hearts full of stories about the Prophet (SAW),
+            sadaqah, and salah.
+          </p>
+          <p>
+            We came back in 2024 with more energy and even more children — <span class="font-semibold text-gray-900">58 of them</span>,
+            aged 3 to 18. And then, in 2025, we tried something totally new: an online edition. We weren’t sure how it would go,
+            but <span class="font-semibold text-gray-900">21 young Muslims</span> joined us virtually from their homes — and the spirit was just as strong.
+          </p>
+        </div>
+      </section>
+
+      <!-- Stats -->
+      <section class="animate-on-scroll">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+            <p class="text-sm font-semibold text-secondary">2023</p>
+            <p class="text-3xl font-bold text-gray-900 mt-2">29</p>
+            <p class="text-gray-600 mt-1">Kids (ages 3–15)</p>
+          </div>
+          <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+            <p class="text-sm font-semibold text-secondary">2024</p>
+            <p class="text-3xl font-bold text-gray-900 mt-2">58</p>
+            <p class="text-gray-600 mt-1">Kids (ages 3–18)</p>
+          </div>
+          <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+            <p class="text-sm font-semibold text-secondary">2025</p>
+            <p class="text-3xl font-bold text-gray-900 mt-2">21</p>
+            <p class="text-gray-600 mt-1">Online participants</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- What we do -->
+      <section class="animate-on-scroll">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+          What we do
+        </h2>
+
+        <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 md:p-8">
+          <p class="text-gray-700 leading-relaxed">
+            It’s not a class, and it’s definitely not a lecture. It’s a day packed with hands-on activities, stories,
+            creativity, and heart. Our goal is simple:
+            <span class="font-semibold text-gray-900">to help children feel Ramadan, not just know about it.</span>
+          </p>
+
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="rounded-xl bg-gray-50 p-4 border border-gray-100">
+              <p class="font-semibold text-gray-900">Sadaqah Jar Decorating</p>
+              <p class="text-gray-600 mt-1">Teaching charity while they create jars to collect coins all month.</p>
+            </div>
+            <div class="rounded-xl bg-gray-50 p-4 border border-gray-100">
+              <p class="font-semibold text-gray-900">DIY Iftar Placemats</p>
+              <p class="text-gray-600 mt-1">Art + duas + sunnah reminders + personal Ramadan goals.</p>
+            </div>
+            <div class="rounded-xl bg-gray-50 p-4 border border-gray-100">
+              <p class="font-semibold text-gray-900">Prayer Mat Colouring</p>
+              <p class="text-gray-600 mt-1">Tiny hands, big meaning — talking about the beauty of salah.</p>
+            </div>
+            <div class="rounded-xl bg-gray-50 p-4 border border-gray-100">
+              <p class="font-semibold text-gray-900">Edible Masjid Cookie Painting</p>
+              <p class="text-gray-600 mt-1">A delicious way to spark meaningful conversations.</p>
+            </div>
+            <div class="rounded-xl bg-gray-50 p-4 border border-gray-100">
+              <p class="font-semibold text-gray-900">Storytime Sessions</p>
+              <p class="text-gray-600 mt-1">Gentle, age-appropriate stories from the Seerah and Ramadan.</p>
+            </div>
+            <div class="rounded-xl bg-gray-50 p-4 border border-gray-100">
+              <p class="font-semibold text-gray-900">Outdoor Scavenger Hunts</p>
+              <p class="text-gray-600 mt-1">Learning as an adventure — manners, pillars, and Ramadan gems.</p>
+            </div>
+          </div>
+
+          <p class="text-gray-700 leading-relaxed mt-6">
+            Each year, we introduce something new — reflective journaling, mini workshops for teens to set Ramadan goals —
+            but always focused on connection: to Allah, to family, to purpose.
+          </p>
+        </div>
+      </section>
+
+      <!-- Why we do it -->
+      <section class="animate-on-scroll">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+          Why we do it
+        </h2>
+        <div class="space-y-4 text-gray-700 leading-relaxed">
+          <p>
+            As a parent, I know how fast the years go by. One minute they’re babbling beside your prayer mat,
+            the next they’re asking why they have to fast. These moments are the perfect time to plant seeds —
+            not of pressure, but of love. Not of guilt, but of understanding.
+          </p>
+          <p>
+            We want our children to look forward to Ramadan — to see it as a time of meaning, connection, and mercy.
+            We want them to associate their faith with warmth, community, creativity, and joy.
+          </p>
+        </div>
+      </section>
+
+      <!-- Looking ahead -->
+      <section class="animate-on-scroll">
+        <div class="bg-primary/5 border border-primary/15 rounded-2xl p-6 md:p-8">
+          <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Looking ahead</h2>
+          <p class="text-gray-700 leading-relaxed">
+            We don’t know exactly what form it’ll take next year — maybe in person again, maybe hybrid —
+            but what we do know is: this tradition is here to stay, in sha Allah.
+          </p>
+
+          <div class="mt-6 flex flex-col sm:flex-row gap-3">
+            <a href="volunteer.html"
+               class="inline-flex items-center justify-center bg-primary text-white px-6 py-3 rounded-full font-semibold hover:bg-primary-dark transition-colors">
+              Volunteer →
+            </a>
+            <a href="index.html#contact"
+               class="inline-flex items-center justify-center bg-secondary text-white px-6 py-3 rounded-full font-semibold hover:bg-secondary-dark transition-colors">
+              Support / Collaborate →
+            </a>
+            <a href="projects.html"
+               class="inline-flex items-center justify-center border border-gray-300 text-gray-800 px-6 py-3 rounded-full font-semibold hover:bg-gray-50 transition-colors">
+              Back to Projects
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="bg-gray-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div>
+          <h3 class="text-2xl font-bold mb-4">The Hyped Eid Community</h3>
+          <p class="text-gray-400 mb-6 max-w-md">
+            Creating vibrant Eid experiences for the whole community. Join us and be part of something greater.
+          </p>
+          <div class="flex gap-4">
+            <a href="https://www.instagram.com/the.hypedeid/" target="_blank" rel="noopener noreferrer"
+               class="social-icon w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073z"/>
+                <circle cx="12" cy="12" r="3.5"/>
+                <circle cx="18.5" cy="5.5" r="1.5"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-3">
+            <li><a href="index.html#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+            <li><a href="index.html#about" class="text-gray-400 hover:text-white transition-colors">About</a></li>
+            <li><a href="projects.html" class="text-gray-400 hover:text-white transition-colors">Projects</a></li>
+            <li><a href="index.html#blog" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
+          <ul class="space-y-3">
+            <li class="flex items-center gap-3 text-gray-400"><span>09099604008</span></li>
+            <li class="flex items-center gap-3 text-gray-400"><span>08107115080</span></li>
+            <li class="flex items-center gap-3 text-gray-400"><span>info@hypedeid.com</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+        <p>&copy; 2025 The Hyped Eid Community. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

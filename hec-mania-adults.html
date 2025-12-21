@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HEC Mania (Adults) | The Hyped Eid Community</title>
+     <link rel="icon" href="./public/logo.png" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { 'poppins': ['Poppins', 'sans-serif'] },
+          colors: {
+            'primary': '#B55A53',
+            'primary-dark': '#9A4C46',
+            'secondary': '#E0ACAC',
+            'secondary-dark': '#C99898',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-white text-gray-800 font-poppins">
+
+  <!-- HEADER -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300 will-change-transform">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+                                                            
+        <!-- Social Icons -->
+        <div class="social-icons">
+          <a href="YOUR_FACEBOOK_LINK" target="_blank" class="icon facebook" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="YOUR_INSTAGRAM_LINK" target="_blank" class="icon instagram" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="YOUR_X_LINK" target="_blank" class="icon x" aria-label="X">
+            <i class="fab fa-x-twitter"></i>
+          </a>
+        </div>
+
+        <!-- Desktop Nav -->
+        <nav class="nav hidden md:flex items-center gap-8" aria-label="Primary">
+          <a href="./index.html" class="text-white hover:text-primary transition-colors font-medium">Home</a>
+          <a href="./about.html" class="text-white hover:text-primary transition-colors font-medium">About us</a>
+
+          <!-- Fixed: Projects should go to the projects page -->
+          <a href="projects.html" class="text-white hover:text-primary transition-colors font-medium">Projects</a>
+
+          <div class="logo mx-10">
+            <a href="#home" aria-label="Go to home">
+              <img
+                src="./public/logo.png"
+                alt="The Hyped Eid Community Logo"
+                style="height: 60px; width: 60px; border-radius: 50%; object-fit: cover; display: block;"
+              >
+            </a>
+          </div>
+
+          <a href="#products" class="text-white hover:text-primary transition-colors font-medium">Shop</a>
+          <a href="#blog" class="text-white hover:text-primary transition-colors font-medium">Blog</a>
+          <a href="#contact" class="text-white hover:text-primary transition-colors font-medium">Contact</a>
+        </nav>
+
+        <a href="#contact" class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium hidden md:inline-flex">
+          Join Us
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+      <nav class="flex flex-col px-4 py-4 gap-4" aria-label="Mobile">
+        <a href="index.html" class="text-gray-700 hover:text-primary transition-colors font-medium">Home</a>
+        <a href="about.html" class="text-gray-700 hover:text-primary transition-colors font-medium">About</a>
+        <a href="projects.html" class="text-gray-700 hover:text-primary transition-colors font-medium">Projects</a>
+        <a href="#blog" class="text-gray-700 hover:text-primary transition-colors font-medium">Blog</a>
+        <a href="#membership" class="text-gray-700 hover:text-primary transition-colors font-medium">Membership</a>
+        <a href="#products" class="text-gray-700 hover:text-primary transition-colors font-medium">Shop</a>
+        <a href="#contact" class="text-gray-700 hover:text-primary transition-colors font-medium">Contact</a>
+
+        <a href="#contact" class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium w-full text-center">
+          Join Us
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO (background set in HTML ✅) -->
+  <section
+    class="hero-section relative min-h-[70vh] flex items-center justify-center bg-cover bg-center bg-no-repeat overflow-hidden"
+    style="background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('./public/FEATURED 2.jpg');"
+  >
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-blob blob-3"></div>
+
+    <div class="text-center text-white px-4 max-w-4xl mx-auto relative z-10 pt-16">
+      <p class="text-secondary font-semibold tracking-wide uppercase">Project</p>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 leading-tight">
+        HEC Mania (Adults)
+      </h1>
+      <p class="text-lg md:text-xl text-gray-200 leading-relaxed">
+        A gentle pause every mother deserved — unwind, uplift, and feel seen.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <main class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+      <!-- Intro -->
+      <section class="animate-on-scroll">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+          Inside HEC Mania Adults
+        </h2>
+
+        <div class="space-y-4 text-gray-700 leading-relaxed">
+          <p>
+            It was a Sunday afternoon wrapped in soft laughs, sisterhood, and soul-soothing moments.
+            On <span class="font-semibold text-gray-900">May 25th, 2025</span>, <span class="font-semibold text-gray-900">HEC Mania Adults: Unwind &amp; Uplift</span>
+            came to life at <span class="font-semibold text-gray-900">Meethaq Hotels, Abuja</span> — and for every woman who walked through those doors,
+            it felt like a much-needed breath of fresh air.
+          </p>
+          <p>
+            This wasn’t just an event. It was a safe space. A soft landing. A “finally, something for me” kind of moment.
+            We designed it for the women who hold everything together — the mums, the aunties, the nurturers — yet rarely get the chance to exhale.
+            And exhale, we did.
+          </p>
+        </div>
+      </section>
+
+      <!-- Highlight cards -->
+      <section class="animate-on-scroll">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+            <p class="text-sm font-semibold text-secondary">Date</p>
+            <p class="text-xl font-bold text-gray-900 mt-2">May 25, 2025</p>
+          </div>
+          <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+            <p class="text-sm font-semibold text-secondary">Location</p>
+            <p class="text-xl font-bold text-gray-900 mt-2">Meethaq Hotels</p>
+            <p class="text-gray-600 mt-1">Abuja</p>
+          </div>
+          <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+            <p class="text-sm font-semibold text-secondary">Theme</p>
+            <p class="text-xl font-bold text-gray-900 mt-2">Unwind &amp; Uplift</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Room full of grace -->
+      <section class="animate-on-scroll">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+          A room full of grace
+        </h2>
+
+        <div class="space-y-4 text-gray-700 leading-relaxed">
+          <p>
+            The room itself told a story: elegant yet unpretentious — with pops of color, touches of rustic charm,
+            and a feel that was both playful and serene.
+          </p>
+          <p>
+            Every detail was intentional, from the scent of warm tea to the gentle nasheed in the background.
+            Women entered shyly at first, clutching their tote bags and scanning the room. But within minutes,
+            laughter started to ripple. Conversations blossomed. Strangers turned into soul sisters.
+          </p>
+        </div>
+      </section>
+
+      <!-- Conversations -->
+      <section class="animate-on-scroll">
+        <div class="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 md:p-8">
+          <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+            Conversations that mattered
+          </h2>
+
+          <div class="space-y-4 text-gray-700 leading-relaxed">
+            <p>
+              Our panel wasn’t about grand speeches or lofty ideas. It was real women sharing real stories —
+              the raw, the funny, the painful, the hopeful.
+            </p>
+            <p>
+              And when Sister <span class="font-semibold text-gray-900">Zarah Maitambari</span> led us into a reflective circle on
+              <span class="font-semibold text-gray-900">Dhul-Hijjah</span>, time slowed. Many of us found ourselves teary-eyed,
+              thinking about how we show up for our families, our faith, and ourselves.
+            </p>
+            <p>
+              It reminded us that spiritual nourishment isn’t something we schedule around the chaos of life —
+              it’s something we deserve to center.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pampered -->
+      <section class="animate-on-scroll">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+          Pampered, played &amp; present
+        </h2>
+
+        <div class="space-y-4 text-gray-700 leading-relaxed">
+          <p>
+            The games were simple but wildly fun. You’d be surprised how quickly a group of grown women can erupt into giggles
+            over trivia and table challenges.
+          </p>
+          <p>
+            Handmade gifts added a lovely touch — proof that self-care can be beautifully practical too.
+          </p>
+        </div>
+      </section>
+
+      <!-- Quote / Takeaway -->
+      <section class="animate-on-scroll">
+        <div class="bg-primary/5 border border-primary/15 rounded-2xl p-6 md:p-8">
+          <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">The takeaway</h2>
+          <p class="text-gray-700 leading-relaxed">
+            Everyone left with a curated souvenir bag — yes. But more importantly, they left feeling lighter.
+          </p>
+
+          <div class="mt-5 rounded-xl bg-white border border-gray-100 p-5">
+            <p class="text-gray-800 font-semibold">“I didn’t know how much I needed this until I sat down and exhaled.</p>
+            <p class="text-gray-700 mt-2">This wasn’t just an event. It was healing.”</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- What's next -->
+      <section class="animate-on-scroll">
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">What’s next?</h2>
+        <div class="space-y-4 text-gray-700 leading-relaxed">
+          <p>
+            HEC Mania Adults reminded us that women — especially mothers — need more spaces like this.
+            Places where joy and faith can live side by side. Where elegance meets ease.
+            Where being seen doesn’t require explanation.
+          </p>
+          <p>
+            We’re already dreaming up the next one. And if you missed this, don’t worry — you haven’t missed out.
+            The doors will open again, in shaa Allah.
+          </p>
+          <p>
+            Until then, keep showing up for yourself. Softly, kindly, unapologetically.
+          </p>
+        </div>
+
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <a href="index.html#contact"
+             class="inline-flex items-center justify-center bg-primary text-white px-6 py-3 rounded-full font-semibold hover:bg-primary-dark transition-colors">
+            Support / Collaborate →
+          </a>
+          <a href="projects.html"
+             class="inline-flex items-center justify-center border border-gray-300 text-gray-800 px-6 py-3 rounded-full font-semibold hover:bg-gray-50 transition-colors">
+            Back to Projects
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="bg-gray-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div>
+          <h3 class="text-2xl font-bold mb-4">The Hyped Eid Community</h3>
+          <p class="text-gray-400 mb-6 max-w-md">
+            Creating vibrant Eid experiences for the whole community. Join us and be part of something greater.
+          </p>
+          <div class="flex gap-4">
+            <a href="https://www.instagram.com/the.hypedeid/" target="_blank" rel="noopener noreferrer"
+               class="social-icon w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073z"/>
+                <circle cx="12" cy="12" r="3.5"/>
+                <circle cx="18.5" cy="5.5" r="1.5"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-3">
+            <li><a href="index.html#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+            <li><a href="index.html#about" class="text-gray-400 hover:text-white transition-colors">About</a></li>
+            <li><a href="projects.html" class="text-gray-400 hover:text-white transition-colors">Projects</a></li>
+            <li><a href="index.html#blog" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
+          <ul class="space-y-3">
+            <li class="flex items-center gap-3 text-gray-400"><span>09099604008</span></li>
+            <li class="flex items-center gap-3 text-gray-400"><span>08107115080</span></li>
+            <li class="flex items-center gap-3 text-gray-400"><span>info@hypedeid.com</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+        <p>&copy; 2025 The Hyped Eid Community. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

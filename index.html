@@ -4,112 +4,136 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Hyped Eid Community</title>
+   <link rel="icon" href="./public/logo.png" type="image/x-icon">
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
+
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- External CSS file -->
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- External CSS -->
   <link rel="stylesheet" href="styles.css">
+   <link rel="icon" type="image/x-icon" href="./public/logo.png">
   <!-- Tailwind Config -->
   <script>
     tailwind.config = {
       theme: {
         extend: {
-          fontFamily: {
-            'poppins': ['Poppins', 'sans-serif'],
-          },
+          fontFamily: { poppins: ['Poppins', 'sans-serif'] },
           colors: {
-    // PRIMARY: Dark Red/Maroon from the logo text (Used for main buttons, link hovers)
-    'primary': '#B55A53',
-    // PRIMARY-DARK: Darker shade for hover states
-    'primary-dark': '#9A4C46',
-    
-    // SECONDARY: Soft Rose Pink from the logo flowers (Used for accents, borders)
-    'secondary': '#E0ACAC',
-    // SECONDARY-DARK: Deeper rose for contrast or secondary hovers
-    'secondary-dark': '#C99898',
-}
+            primary: '#B55A53',
+            'primary-dark': '#9A4C46',
+            secondary: '#E0ACAC',
+            'secondary-dark': '#C99898',
+          }
         }
       }
     }
   </script>
 </head>
-<body class="bg-white text-gray-800">
 
-  <header class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300">
+<body class="bg-white text-gray-800 font-poppins">
+
+  <!-- HEADER -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300 will-change-transform">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 md:h-20">
-           <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+                                                            
+        <!-- Social Icons -->
+        <div class="social-icons">
+          <a href="YOUR_FACEBOOK_LINK" target="_blank" class="icon facebook" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="YOUR_INSTAGRAM_LINK" target="_blank" class="icon instagram" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="YOUR_X_LINK" target="_blank" class="icon x" aria-label="X">
+            <i class="fab fa-x-twitter"></i>
+          </a>
+        </div>
 
-           <div class="social-icons">
-              <a href="YOUR_FACEBOOK_LINK" target="_blank" class="icon facebook">
-                 <i class="fab fa-facebook-f"></i>
-              </a>
-               <a href="YOUR_INSTAGRAM_LINK" target="_blank" class="icon instagram">
-                  <i class="fab fa-instagram"></i>
-                </a>
-              <a href="" target="_blank" class="icon x">
-               <i class="fab fa-x-twitter"></i> 
-              </a>
-            </div>
-        
-        <nav class="hidden md:flex items-center gap-8">
-          <a href="#home" class="text-white hover:text-primary transition-colors font-medium">Home</a>
-            <a href="./about.html" class="text-white hover:text-primary transition-colors font-medium">About us</a>
-             <a href="#products" class="text-white hover:text-primary transition-colors font-medium">Projects</a>
+        <!-- Desktop Nav -->
+        <nav class="nav hidden md:flex items-center gap-8" aria-label="Primary">
+          <a href="./index.html" class="text-white hover:text-primary transition-colors font-medium">Home</a>
+          <a href="./about.html" class="text-white hover:text-primary transition-colors font-medium">About us</a>
 
-              <div class="logo mx-10">
-                 <img 
-                 src="./public/logo.png" 
-                 alt="hypeeid Logo" 
-                 style="height: 60px; width: 60px; border-radius: 50%; object-fit: cover; display: block;"
-    > 
-               </div>
-             <a href="" class="text-white hover:text-primary transition-colors font-medium">shop</a>
+          <!-- Fixed: Projects should go to the projects page -->
+          <a href="projects.html" class="text-white hover:text-primary transition-colors font-medium">Projects</a>
+
+          <div class="logo mx-10">
+            <a href="#home" aria-label="Go to home">
+              <img
+                src="./public/logo.png"
+                alt="The Hyped Eid Community Logo"
+                style="height: 60px; width: 60px; border-radius: 50%; object-fit: cover; display: block;"
+              >
+            </a>
+          </div>
+
+          <a href="#products" class="text-white hover:text-primary transition-colors font-medium">Shop</a>
           <a href="#blog" class="text-white hover:text-primary transition-colors font-medium">Blog</a>
-           <a href="#contact" class="text-white hover:text-primary transition-colors font-medium">contact</a>
+          <a href="#contact" class="text-white hover:text-primary transition-colors font-medium">Contact</a>
         </nav>
-        <button class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium hidden md:block">
+
+        <a href="#contact" class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium hidden md:inline-flex">
           Join Us
-        </button>
-        <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2">
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
           <span class="w-6 h-0.5 bg-white transition-all"></span>
           <span class="w-6 h-0.5 bg-white transition-all"></span>
           <span class="w-6 h-0.5 bg-white transition-all"></span>
         </button>
       </div>
     </div>
+
+    <!-- Mobile Menu -->
     <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
-      <nav class="flex flex-col px-4 py-4 gap-4">
-        <a href="#home" class="text-gray-700 hover:text-primary transition-colors font-medium">Home</a>
-      
+      <nav class="flex flex-col px-4 py-4 gap-4" aria-label="Mobile">
+        <a href="index.html" class="text-gray-700 hover:text-primary transition-colors font-medium">Home</a>
+        <a href="about.html" class="text-gray-700 hover:text-primary transition-colors font-medium">About</a>
+        <a href="projects.html" class="text-gray-700 hover:text-primary transition-colors font-medium">Projects</a>
         <a href="#blog" class="text-gray-700 hover:text-primary transition-colors font-medium">Blog</a>
         <a href="#membership" class="text-gray-700 hover:text-primary transition-colors font-medium">Membership</a>
-        <a href="#products" class="text-gray-700 hover:text-primary transition-colors font-medium">Products</a>
-        <a href="#about" class="text-gray-700 hover:text-primary transition-colors font-medium">About</a>
-        <button class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium w-full">
+        <a href="#products" class="text-gray-700 hover:text-primary transition-colors font-medium">Shop</a>
+        <a href="#contact" class="text-gray-700 hover:text-primary transition-colors font-medium">Contact</a>
+
+        <a href="#contact" class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium w-full text-center">
           Join Us
-        </button>
+        </a>
       </nav>
     </div>
   </header>
 
-  <!-- Hero Section with Background Image and Centered Text -->
-  <section id="home" class="hero-section relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat">
-    <div class="text-center text-white px-4 max-w-4xl mx-auto">
+  <!-- HERO -->
+  <section
+    id="home"
+    class="hero-section relative min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat overflow-hidden"
+    style="background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('./public/NO. 1.jpg');"
+  >
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-blob blob-3"></div>
+
+    <div class="text-center text-white px-4 max-w-4xl mx-auto relative z-10">
       <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
         Welcome to The Hyped Eid Community!
       </h1>
       <p class="text-lg md:text-xl lg:text-2xl mb-8 text-gray-200 leading-relaxed">
-        Enter our vibrant community on a mission! Our goal? To turn Eid into a spectacular occasion for both young and old. We're cranking up the Eid hype, making it THE celebration to look forward to. 
+        Enter our vibrant community on a mission! Our goal? To turn Eid into a spectacular occasion for both young and old. We're cranking up the Eid hype, making it THE celebration to look forward to.
       </p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
-        <a href="#about" class="bg-secondary text-white px-8 py-3 rounded-full text-lg font-semibold hover:bg-secondary-dark transition-colors">
+        <a href="about.html" class="bg-secondary text-white px-8 py-3 rounded-full text-lg font-semibold hover:bg-secondary-dark transition-colors button-glow">
           Discover More
         </a>
-        
       </div>
     </div>
+
+    <div class="scroll-cue" aria-hidden="true"></div>
   </section>
 
   <!-- Our Goals Section -->
@@ -204,7 +228,7 @@
     </div>
   </section>
 
-  <!-- Featured Blog Posts 
+  <!-- Featured Blog Posts -->
   <section id="blog" class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-16">
@@ -215,16 +239,15 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          Blog Post 1 
         <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
           <div class="relative h-56 overflow-hidden">
-            <img src="/placeholder.svg?height=300&width=400" alt="Eid Decorations" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+            <img src="./public/FEATURED 1.png" alt="Creative Eid Decoration Ideas" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy">
           </div>
           <div class="p-6">
-            <span class="text-secondary text-sm font-semibold">Decoration</span>
+            <span class="text-secondary text-sm font-semibold">Decor</span>
             <h3 class="text-xl font-bold text-gray-900 mt-2 mb-3">Creative Eid Decoration Ideas</h3>
             <p class="text-gray-600 mb-4">
-              Transform your home into a festive paradise with these amazing DIY decoration ideas for Eid celebrations.
+              Transform your home into a festive paradise with easy DIY pieces and kid-friendly crafts.
             </p>
             <a href="#" class="text-primary font-semibold hover:text-primary-dark inline-flex items-center gap-1">
               Read More <span>→</span>
@@ -232,16 +255,15 @@
           </div>
         </article>
 
-          Blog Post 1 -
         <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
           <div class="relative h-56 overflow-hidden">
-            <img src="/placeholder.svg?height=300&width=400" alt="Eid Recipes" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+            <img src="./public/FEATURED 2.jpg" alt="Traditional Eid Recipes" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy">
           </div>
           <div class="p-6">
             <span class="text-secondary text-sm font-semibold">Recipes</span>
             <h3 class="text-xl font-bold text-gray-900 mt-2 mb-3">Traditional Eid Recipes</h3>
             <p class="text-gray-600 mb-4">
-              Discover mouth-watering traditional recipes that will make your Eid feast unforgettable.
+              Share the flavours of Eid with family-favourite classics and quick weeknight treats.
             </p>
             <a href="#" class="text-primary font-semibold hover:text-primary-dark inline-flex items-center gap-1">
               Read More <span>→</span>
@@ -249,16 +271,15 @@
           </div>
         </article>
 
-          Blog Post 1 --
         <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
           <div class="relative h-56 overflow-hidden">
-            <img src="/placeholder.svg?height=300&width=400" alt="Eid Gifts" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+            <img src="./public/FEATURED 3.png" alt="Eid Gift Ideas for Kids" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy">
           </div>
           <div class="p-6">
-            <span class="text-secondary text-sm font-semibold">Gifts</span>
+            <span class="text-secondary text-sm font-semibold">Gifting</span>
             <h3 class="text-xl font-bold text-gray-900 mt-2 mb-3">Eid Gift Ideas for Kids</h3>
             <p class="text-gray-600 mb-4">
-              Make the little ones smile with these thoughtful and exciting gift ideas for Eid.
+              Make the little ones smile with thoughtful, faith-inspired gifts and activity packs.
             </p>
             <a href="#" class="text-primary font-semibold hover:text-primary-dark inline-flex items-center gap-1">
               Read More <span>→</span>
@@ -267,7 +288,7 @@
         </article>
       </div>
     </div>
-  </section>   -->
+  </section>
 
   <!-- Membership Section -->
   <section id="membership" class="py-20 bg-primary">
@@ -280,14 +301,11 @@
       </div>
 
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-        <!-- Image on Left -->
         <div class="relative h-80 lg:h-[450px] rounded-2xl overflow-hidden shadow-2xl">
-          <img src="./public/NO. 2.jpg" alt="Join Our Community" class="w-full h-full object-cover">
+          <img src="./public/NO. 2.jpg" alt="Join Our Community" class="w-full h-full object-cover" loading="lazy">
         </div>
 
-        <!-- Membership Plans on Right -->
         <div class="space-y-6">
-          <!-- Individual Membership -->
           <div class="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-shadow">
             <div class="flex items-start gap-4">
               <div class="bg-red-100 p-3 rounded-xl">
@@ -296,19 +314,18 @@
                 </svg>
               </div>
               <div class="flex-1">
-                <span class="text-sm font-semibold text-red-500 uppercase tracking-wide">Health</span>
+               
                 <h3 class="text-2xl font-bold text-gray-900 mt-1 mb-3">Individual Membership</h3>
                 <p class="text-gray-600 mb-4">
                   Join as an individual and be part of our growing Eid community. Access exclusive events, resources, and connect with like-minded members.
                 </p>
-                <a href="#" class="inline-block bg-primary text-white px-6 py-2 rounded-full font-semibold hover:bg-primary-dark transition-colors">
+                <a href="participant.html" class="inline-block bg-primary text-white px-6 py-2 rounded-full font-semibold hover:bg-primary-dark transition-colors">
                   Join Now
                 </a>
               </div>
             </div>
           </div>
 
-          <!-- Business Membership -->
           <div class="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-shadow border-2 border-secondary">
             <div class="flex items-start gap-4">
               <div class="bg-blue-100 p-3 rounded-xl">
@@ -316,13 +333,12 @@
                   <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
                 </svg>
               </div>
-              <div class="flex-1">
-                <span class="text-sm font-semibold text-blue-500 uppercase tracking-wide">Education</span>
+              <div class="flex-1"> 
                 <h3 class="text-2xl font-bold text-gray-900 mt-1 mb-3">Business Membership</h3>
                 <p class="text-gray-600 mb-4">
                   Partner with us as a business and showcase your brand while supporting our community initiatives and educational programs.
                 </p>
-                <a href="#" class="inline-block bg-secondary text-white px-6 py-2 rounded-full font-semibold hover:bg-secondary-dark transition-colors">
+                <a href="vendor.html" class="inline-block bg-secondary text-white px-6 py-2 rounded-full font-semibold hover:bg-secondary-dark transition-colors">
                   Partner With Us
                 </a>
               </div>
@@ -344,28 +360,22 @@
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-        <!-- Product 1 -->
         <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
           <div class="relative h-64 overflow-hidden">
-            <img src="./public/FEATURED 1.png" alt="Eid Gift Box" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="./public/FEATURED 1.png" alt="Featured Product 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
           </div>
-          
         </div>
 
-        <!-- Product 2 -->
         <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
           <div class="relative h-64 overflow-hidden">
-            <img src="./public/FEATURED 2.jpg" alt="Eid Gift Box" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
-            
+            <img src="./public/FEATURED 2.jpg" alt="Featured Product 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
           </div>
-          
         </div>
-        <!-- Product 3 -->
+
         <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
           <div class="relative h-64 overflow-hidden">
-            <img src="./public/FEATURED 3.png" alt="Eid Gift Box" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"> 
+            <img src="./public/FEATURED 3.png" alt="Featured Product 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
           </div>
-          
         </div>
       </div>
     </div>
@@ -378,8 +388,10 @@
       <p class="text-green-100 mb-10 max-w-2xl mx-auto text-lg">
         Follow our journey and stay connected with our community on Instagram
       </p>
-      <a href="https://www.instagram.com/reel/CrsgZ-EI9pX/?igshid=MzRlODBiNWFlZA==" target="_blank" rel="noopener noreferrer" class="relative block max-w-2xl mx-auto rounded-2xl overflow-hidden shadow-2xl group">
-        <img src="/placeholder.svg?height=400&width=700" alt="Watch Video" class="w-full h-64 md:h-80 object-cover group-hover:scale-105 transition-transform duration-300">
+
+      <a href="https://www.instagram.com/reel/CrsgZ-EI9pX/?igshid=MzRlODBiNWFlZA==" target="_blank" rel="noopener noreferrer"
+         class="relative block max-w-2xl mx-auto rounded-2xl overflow-hidden shadow-2xl group">
+        <img src="./public/FEATURED 2.jpg" alt="Watch Video" class="w-full h-64 md:h-80 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
         <div class="absolute inset-0 bg-black/30 flex items-center justify-center group-hover:bg-black/40 transition-colors">
           <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
             <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-primary ml-1" viewBox="0 0 24 24" fill="currentColor">
@@ -388,16 +400,15 @@
           </div>
         </div>
       </a>
-      <a href="https://www.instagram.com/the.hypedeid/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 mt-8 text-white font-semibold hover:text-secondary transition-colors">
-        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-        </svg>
+
+      <a href="https://www.instagram.com/the.hypedeid/" target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 mt-8 text-white font-semibold hover:text-secondary transition-colors">
         Follow us @the.hypedeid
       </a>
     </div>
   </section>
 
-  <!-- About Section -->
+  <!-- About Section
   <section id="about" class="py-20 bg-gray-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -413,12 +424,13 @@
             Get In Touch
           </a>
         </div>
+
         <div class="relative h-80 lg:h-[450px] rounded-2xl overflow-hidden shadow-xl">
-          <img src="/placeholder.svg?height=500&width=600" alt="About The Hyped Eid Community" class="w-full h-full object-cover">
+          <img src="./public/NO. 1.jpg" alt="About The Hyped Eid Community" class="w-full h-full object-cover" loading="lazy">
         </div>
       </div>
     </div>
-  </section>
+  </section>  -->
 
   <!-- Testimonials -->
   <section id="testimonials" class="py-20 bg-white">
@@ -429,13 +441,7 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <!-- Testimonial 1 - Umm A -->
         <div class="bg-gray-50 p-8 rounded-2xl shadow-lg">
-          <div class="text-secondary mb-4">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M11.192 15.757c0-.88-.23-1.618-.69-2.217-.326-.412-.768-.683-1.327-.812-.55-.128-1.07-.137-1.54-.028-.16-.95.1-1.956.76-3.022.66-1.065 1.515-1.867 2.558-2.403L9.373 5c-.8.396-1.56.898-2.26 1.505-.71.607-1.34 1.305-1.9 2.094s-.98 1.68-1.25 2.69-.346 2.04-.217 3.1c.168 1.4.62 2.52 1.356 3.35.735.84 1.652 1.26 2.748 1.26.965 0 1.766-.29 2.4-.878.628-.576.94-1.365.94-2.368l.002.003zm9.124 0c0-.88-.23-1.618-.69-2.217-.326-.42-.768-.69-1.327-.817-.55-.128-1.07-.137-1.54-.028-.16-.95.1-1.956.76-3.022.66-1.065 1.515-1.867 2.558-2.403L18.49 5c-.8.396-1.555.898-2.26 1.505-.708.607-1.34 1.305-1.894 2.094-.556.79-.97 1.68-1.24 2.69-.273 1.01-.345 2.04-.217 3.1.168 1.4.62 2.52 1.356 3.35.735.84 1.652 1.26 2.748 1.26.965 0 1.766-.29 2.4-.878.628-.576.94-1.365.94-2.368l-.007.003z"/>
-            </svg>
-          </div>
           <p class="text-gray-700 mb-6 leading-relaxed text-lg">
             "Thank you all for the inspiration and encouragement. I wasn't even thinking of any decorations until I joined this platform."
           </p>
@@ -450,13 +456,7 @@
           </div>
         </div>
 
-        <!-- Testimonial 2 - Halima -->
         <div class="bg-gray-50 p-8 rounded-2xl shadow-lg">
-          <div class="text-secondary mb-4">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M11.192 15.757c0-.88-.23-1.618-.69-2.217-.326-.412-.768-.683-1.327-.812-.55-.128-1.07-.137-1.54-.028-.16-.95.1-1.956.76-3.022.66-1.065 1.515-1.867 2.558-2.403L9.373 5c-.8.396-1.56.898-2.26 1.505-.71.607-1.34 1.305-1.9 2.094s-.98 1.68-1.25 2.69-.346 2.04-.217 3.1c.168 1.4.62 2.52 1.356 3.35.735.84 1.652 1.26 2.748 1.26.965 0 1.766-.29 2.4-.878.628-.576.94-1.365.94-2.368l.002.003zm9.124 0c0-.88-.23-1.618-.69-2.217-.326-.42-.768-.69-1.327-.817-.55-.128-1.07-.137-1.54-.028-.16-.95.1-1.956.76-3.022.66-1.065 1.515-1.867 2.558-2.403L18.49 5c-.8.396-1.555.898-2.26 1.505-.708.607-1.34 1.305-1.894 2.094-.556.79-.97 1.68-1.24 2.69-.273 1.01-.345 2.04-.217 3.1.168 1.4.62 2.52 1.356 3.35.735.84 1.652 1.26 2.748 1.26.965 0 1.766-.29 2.4-.878.628-.576.94-1.365.94-2.368l-.007.003z"/>
-            </svg>
-          </div>
           <p class="text-gray-700 mb-6 leading-relaxed text-lg">
             "So I got a lot of ideas and decor from this community. From Food, gifts and decor."
           </p>
@@ -471,13 +471,7 @@
           </div>
         </div>
 
-        <!-- Testimonial 3 - Badiyah -->
         <div class="bg-gray-50 p-8 rounded-2xl shadow-lg">
-          <div class="text-secondary mb-4">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M11.192 15.757c0-.88-.23-1.618-.69-2.217-.326-.412-.768-.683-1.327-.812-.55-.128-1.07-.137-1.54-.028-.16-.95.1-1.956.76-3.022.66-1.065 1.515-1.867 2.558-2.403L9.373 5c-.8.396-1.56.898-2.26 1.505-.71.607-1.34 1.305-1.9 2.094s-.98 1.68-1.25 2.69-.346 2.04-.217 3.1c.168 1.4.62 2.52 1.356 3.35.735.84 1.652 1.26 2.748 1.26.965 0 1.766-.29 2.4-.878.628-.576.94-1.365.94-2.368l.002.003zm9.124 0c0-.88-.23-1.618-.69-2.217-.326-.42-.768-.69-1.327-.817-.55-.128-1.07-.137-1.54-.028-.16-.95.1-1.956.76-3.022.66-1.065 1.515-1.867 2.558-2.403L18.49 5c-.8.396-1.555.898-2.26 1.505-.708.607-1.34 1.305-1.894 2.094-.556.79-.97 1.68-1.24 2.69-.273 1.01-.345 2.04-.217 3.1.168 1.4.62 2.52 1.356 3.35.735.84 1.652 1.26 2.748 1.26.965 0 1.766-.29 2.4-.878.628-.576.94-1.365.94-2.368l-.007.003z"/>
-            </svg>
-          </div>
           <p class="text-gray-700 mb-6 leading-relaxed text-lg">
             "The excitement on my kids face is priceless! The younger one kept saying 'Yau neh birthday in sallah' he thinks sallah is a person."
           </p>
@@ -499,75 +493,36 @@
   <footer id="contact" class="bg-gray-900 text-white py-16">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
-        <!-- Brand -->
+
         <div class="md:col-span-2">
+           <div class="flex items-center space-x-3 mb-3">
+          <img src="./public/logo.png" alt="hype eid  Logo" class="w-12 h-12 object-contain">
+        </div>
           <h3 class="text-2xl font-bold mb-4">The Hyped Eid Community</h3>
           <p class="text-gray-400 mb-6 max-w-md">
             Creating vibrant Eid experiences for the whole community. Join us and be part of something greater.
           </p>
-          <div class="flex gap-4">
-            <a href="https://www.instagram.com/the.hypedeid/" target="_blank" rel="noopener noreferrer" class="social-icon w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
-              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073z"/>
-                <circle cx="12" cy="12" r="3.5"/>
-                <circle cx="18.5" cy="5.5" r="1.5"/>
-              </svg>
-            </a>
-            <a href="#" class="social-icon w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
-              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
-              </svg>
-            </a>
-            <a href="#" class="social-icon w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
-              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-              </svg>
-            </a>
-          </div>
         </div>
 
-        <!-- Quick Links -->
         <div>
           <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
           <ul class="space-y-3">
-            <li><a href="#home" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+            <li><a href="index.html" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
             <li><a href="#goals" class="text-gray-400 hover:text-white transition-colors">Our Goals</a></li>
             <li><a href="#blog" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
             <li><a href="#membership" class="text-gray-400 hover:text-white transition-colors">Membership</a></li>
-            <li><a href="#products" class="text-gray-400 hover:text-white transition-colors">Products</a></li>
+            <li><a href="#products" class="text-gray-400 hover:text-white transition-colors">Shop</a></li>
             <li><a href="#about" class="text-gray-400 hover:text-white transition-colors">About</a></li>
           </ul>
         </div>
 
-        <!-- Contact -->
         <div>
           <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
           <ul class="space-y-3">
-            <li class="flex items-center gap-3 text-gray-400">
-              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-              </svg>
-              <span>Alkali Street, Apo, Abuja</span>
-            </li>
-            <li class="flex items-center gap-3 text-gray-400">
-              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-              </svg>
-              <span>09099604008</span>
-            </li>
-            <li class="flex items-center gap-3 text-gray-400">
-              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-              </svg>
-              <span>08107115080</span>
-            </li>
-            <li class="flex items-center gap-3 text-gray-400">
-              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-              </svg>
-              <span>info@hypedeid.com</span>
-            </li>
+            <li class="text-gray-400">Alkali Street, Apo, Abuja</li>
+            <li class="text-gray-400">09099604008</li>
+            <li class="text-gray-400">08107115080</li>
+            <li class="text-gray-400">info@hypedeid.com</li>
           </ul>
         </div>
       </div>

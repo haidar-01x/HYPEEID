@@ -6,10 +6,12 @@
   <title>The Hyped Eid Community</title>
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
+  
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <!-- External CSS file -->
   <link rel="stylesheet" href="about.css">
+  <link rel="icon" type="image/x-icon" href="./public/logo.png">
   <!-- Tailwind Config -->
   <script>
     tailwind.config = {
@@ -36,60 +38,74 @@
 </head>
 <body class="bg-white text-gray-800">
 
-  <header class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300">
+  <!-- HEADER -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300 will-change-transform">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 md:h-20">
-           <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+                                                            
+        <!-- Social Icons -->
+        <div class="social-icons">
+          <a href="YOUR_FACEBOOK_LINK" target="_blank" class="icon facebook" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="YOUR_INSTAGRAM_LINK" target="_blank" class="icon instagram" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="YOUR_X_LINK" target="_blank" class="icon x" aria-label="X">
+            <i class="fab fa-x-twitter"></i>
+          </a>
+        </div>
 
-           <div class="social-icons">
-              <a href="YOUR_FACEBOOK_LINK" target="_blank" class="icon facebook">
-                 <i class="fab fa-facebook-f"></i>
-              </a>
-               <a href="YOUR_INSTAGRAM_LINK" target="_blank" class="icon instagram">
-                  <i class="fab fa-instagram"></i>
-                </a>
-              <a href="" target="_blank" class="icon x">
-               <i class="fab fa-x-twitter"></i> 
-              </a>
-            </div>
-        
-        <nav class="hidden md:flex items-center gap-8">
-          <a href="#home" class="text-white hover:text-primary transition-colors font-medium">Home</a>
-            <a href="./about.html" class="text-white hover:text-primary transition-colors font-medium">About us</a>
-             <a href="#products" class="text-white hover:text-primary transition-colors font-medium">Projects</a>
+        <!-- Desktop Nav -->
+        <nav class="nav hidden md:flex items-center gap-8" aria-label="Primary">
+          <a href="./index.html" class="text-white hover:text-primary transition-colors font-medium">Home</a>
+          <a href="./about.html" class="text-white hover:text-primary transition-colors font-medium">About us</a>
 
-              <div class="logo mx-10">
-                 <img 
-                 src="./public/logo.png" 
-                 alt="hypeeid Logo" 
-                 style="height: 60px; width: 60px; border-radius: 50%; object-fit: cover; display: block;"
-    > 
-               </div>
-             <a href="" class="text-white hover:text-primary transition-colors font-medium">shop</a>
+          <!-- Fixed: Projects should go to the projects page -->
+          <a href="projects.html" class="text-white hover:text-primary transition-colors font-medium">Projects</a>
+
+          <div class="logo mx-10">
+            <a href="#home" aria-label="Go to home">
+              <img
+                src="./public/logo.png"
+                alt="The Hyped Eid Community Logo"
+                style="height: 60px; width: 60px; border-radius: 50%; object-fit: cover; display: block;"
+              >
+            </a>
+          </div>
+
+          <a href="#products" class="text-white hover:text-primary transition-colors font-medium">Shop</a>
           <a href="#blog" class="text-white hover:text-primary transition-colors font-medium">Blog</a>
-           <a href="#contact" class="text-white hover:text-primary transition-colors font-medium">contact</a>
+          <a href="#contact" class="text-white hover:text-primary transition-colors font-medium">Contact</a>
         </nav>
-        <button class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium hidden md:block">
+
+        <a href="#contact" class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium hidden md:inline-flex">
           Join Us
-        </button>
-        <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2">
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
           <span class="w-6 h-0.5 bg-white transition-all"></span>
           <span class="w-6 h-0.5 bg-white transition-all"></span>
           <span class="w-6 h-0.5 bg-white transition-all"></span>
         </button>
       </div>
     </div>
+
+    <!-- Mobile Menu -->
     <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
-      <nav class="flex flex-col px-4 py-4 gap-4">
-        <a href="#home" class="text-gray-700 hover:text-primary transition-colors font-medium">Home</a>
-      
+      <nav class="flex flex-col px-4 py-4 gap-4" aria-label="Mobile">
+        <a href="index.html" class="text-gray-700 hover:text-primary transition-colors font-medium">Home</a>
+        <a href="about.html" class="text-gray-700 hover:text-primary transition-colors font-medium">About</a>
+        <a href="projects.html" class="text-gray-700 hover:text-primary transition-colors font-medium">Projects</a>
         <a href="#blog" class="text-gray-700 hover:text-primary transition-colors font-medium">Blog</a>
         <a href="#membership" class="text-gray-700 hover:text-primary transition-colors font-medium">Membership</a>
-        <a href="#products" class="text-gray-700 hover:text-primary transition-colors font-medium">Products</a>
-        <a href="#about" class="text-gray-700 hover:text-primary transition-colors font-medium">About</a>
-        <button class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium w-full">
+        <a href="#products" class="text-gray-700 hover:text-primary transition-colors font-medium">Shop</a>
+        <a href="#contact" class="text-gray-700 hover:text-primary transition-colors font-medium">Contact</a>
+
+        <a href="#contact" class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium w-full text-center">
           Join Us
-        </button>
+        </a>
       </nav>
     </div>
   </header>
@@ -277,7 +293,7 @@
 
             <!-- Image -->
             <div class="relative h-96 rounded-2xl overflow-hidden shadow-2xl about-animate">
-              <img src="./public/aishalawan.png" alt="Aisha Lawan Guba - Founder" class="w-full h-full object-cover">
+              <img src="./public/aishalawan.png" alt="Aisha Lawan Guba - Founder" class="w-full h-full ">
             </div>
           </div>
 
@@ -286,25 +302,25 @@
       <section class="py-16 bg-white">
   <div class=" mx-auto px-6 text-center">
     
-    <!-- Section Title -->
+    <!-- Section Title 
     <h2 class="text-4xl font-extrabold text-gray-900 mb-4">
-      Meet the Team
+     Meet the Team
     </h2>
     <p class="text-gray-600 mb-12 max-w-2xl mx-auto">
       Our leadership team combines expertise, innovation, and dedication to drive success.
-    </p>
+    </p> -->
 
-    <!-- Team Grid -->
-    <div class="grid gap-10 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+    <!-- Team Grid 
+    <div class="grid gap-10 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5"> -->
       
-      <!-- Team Member -->
+      <!-- Team Member 
       <div class="flex flex-col items-center">
         <img src=""
              alt="Team member"
              class="w-32 h-32 rounded-full object-cover shadow-lg mb-4">
         <h3 class="text-lg font-semibold text-gray-900">Name</h3>
         <p class="text-sm text-gray-500">Chief Financial Officer</p>
-      </div>
+      </div> 
 
       <div class="flex flex-col items-center">
         <img src="https://via.placeholder.com/300"
@@ -336,11 +352,11 @@
              class="w-32 h-32 rounded-full object-cover shadow-lg mb-4">
         <h3 class="text-lg font-semibold text-gray-900">Xxx</h3>
         <p class="text-sm text-gray-500">Event Coordinator</p>
-      </div>
+      </div> -->
 
     </div>
-  </div>
-</section>
+   </div>
+  </section>
   </div>
 </section>
 
@@ -380,6 +396,7 @@
   </div>
 </section>
   </section>
+
 
   <!-- Footer -->
   <footer class="bg-gray-900 text-white py-12">

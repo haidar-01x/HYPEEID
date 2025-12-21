@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vendor Registration | Hyped Eid</title>
+       <link rel="icon" href="./public/logo.png" type="image/x-icon">
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts + Icons (matches your current pages) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+   <link rel="icon" type="image/x-icon" href="./public/logo.png">
+  <!-- Your existing CSS -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { poppins: ['Poppins', 'sans-serif'] },
+          colors: {
+            primary: '#B55A53',
+            'primary-dark': '#9A4C46',
+            secondary: '#E0ACAC',
+            'secondary-dark': '#C99898',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-white text-gray-800 font-poppins">
+    <!-- HEADER -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300 will-change-transform">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+                                                            
+        <!-- Social Icons -->
+        <div class="social-icons">
+          <a href="YOUR_FACEBOOK_LINK" target="_blank" class="icon facebook" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="YOUR_INSTAGRAM_LINK" target="_blank" class="icon instagram" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="YOUR_X_LINK" target="_blank" class="icon x" aria-label="X">
+            <i class="fab fa-x-twitter"></i>
+          </a>
+        </div>
+
+        <!-- Desktop Nav -->
+        <nav class="nav hidden md:flex items-center gap-8" aria-label="Primary">
+          <a href="./index.html" class="text-white hover:text-primary transition-colors font-medium">Home</a>
+          <a href="./about.html" class="text-white hover:text-primary transition-colors font-medium">About us</a>
+
+          <!-- Fixed: Projects should go to the projects page -->
+          <a href="projects.html" class="text-white hover:text-primary transition-colors font-medium">Projects</a>
+
+          <div class="logo mx-10">
+            <a href="#home" aria-label="Go to home">
+              <img
+                src="./public/logo.png"
+                alt="The Hyped Eid Community Logo"
+                style="height: 60px; width: 60px; border-radius: 50%; object-fit: cover; display: block;"
+              >
+            </a>
+          </div>
+
+          <a href="#products" class="text-white hover:text-primary transition-colors font-medium">Shop</a>
+          <a href="#blog" class="text-white hover:text-primary transition-colors font-medium">Blog</a>
+          <a href="#contact" class="text-white hover:text-primary transition-colors font-medium">Contact</a>
+        </nav>
+
+        <a href="#contact" class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium hidden md:inline-flex">
+          Join Us
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+          <span class="w-6 h-0.5 bg-white transition-all"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+      <nav class="flex flex-col px-4 py-4 gap-4" aria-label="Mobile">
+        <a href="index.html" class="text-gray-700 hover:text-primary transition-colors font-medium">Home</a>
+        <a href="about.html" class="text-gray-700 hover:text-primary transition-colors font-medium">About</a>
+        <a href="projects.html" class="text-gray-700 hover:text-primary transition-colors font-medium">Projects</a>
+        <a href="#blog" class="text-gray-700 hover:text-primary transition-colors font-medium">Blog</a>
+        <a href="#membership" class="text-gray-700 hover:text-primary transition-colors font-medium">Membership</a>
+        <a href="#products" class="text-gray-700 hover:text-primary transition-colors font-medium">Shop</a>
+        <a href="#contact" class="text-gray-700 hover:text-primary transition-colors font-medium">Contact</a>
+
+        <a href="#contact" class="bg-primary text-white px-5 py-2 rounded-full hover:bg-primary-dark transition-colors font-medium w-full text-center">
+          Join Us
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-section relative min-h-[55vh] flex items-center justify-center bg-cover bg-center bg-no-repeat overflow-hidden">
+    <div class="text-center text-white px-4 max-w-3xl mx-auto relative z-10 pt-24 md:pt-28">
+      <h1 class="text-3xl md:text-5xl font-bold mb-4 leading-tight">Vendor Registration</h1>
+      <p class="text-base md:text-lg text-gray-200 leading-relaxed">
+        Apply for a stall at the Hyped Eid Bazaar. We use a secure Google Form so you can upload required files.
+      </p>
+
+      <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a
+          href="https://forms.gle/WLRwq1WApsHUJb819"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center rounded-full bg-primary px-10 py-3 text-sm font-semibold text-white hover:bg-primary-dark transition-colors shadow-[0_10px_30px_rgba(181,90,83,0.25)]"
+        >
+          Open Vendor Application Form →
+        </a>
+
+        <a
+          href="participant.html"
+          class="inline-flex items-center justify-center rounded-full border border-white/50 px-10 py-3 text-sm font-semibold text-white hover:bg-white/10 transition-colors"
+        >
+          Register to Attend
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <main class="py-12">
+    <div class="max-w-5xl mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Left: Info -->
+        <section class="lg:col-span-2 bg-white rounded-2xl shadow-lg border border-gray-100 p-6 md:p-8">
+          <h2 class="text-xl md:text-2xl font-semibold text-gray-900">Before you apply</h2>
+          <p class="mt-2 text-gray-600">
+            This vendor application is hosted on Google Forms because it includes a <b>file upload</b> section.
+            That’s why it opens in a new tab.
+          </p>
+
+          <div class="mt-6 rounded-xl border border-gray-200 bg-gray-50 p-5">
+            <h3 class="font-semibold text-gray-900">What you should prepare</h3>
+            <ul class="mt-3 space-y-2 text-sm text-gray-700 list-disc pl-5">
+              <li>Business / brand name and contact details</li>
+              <li>Product category (what you sell)</li>
+              <li>Social media link (Instagram/website) if available</li>
+              <li>Any required documents/images to upload (as requested in the form)</li>
+            </ul>
+          </div>
+
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="rounded-xl border border-gray-200 p-5">
+              <p class="text-sm font-semibold text-gray-900">Tip</p>
+              <p class="mt-2 text-sm text-gray-600">
+                File upload in Google Forms may require you to be signed into a Google account.
+              </p>
+            </div>
+            <div class="rounded-xl border border-gray-200 p-5">
+              <p class="text-sm font-semibold text-gray-900">Need help?</p>
+              <p class="mt-2 text-sm text-gray-600">
+                If you have questions about vendor requirements, use the “Chat with us” button in the header.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a
+              href="https://forms.gle/WLRwq1WApsHUJb819"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center rounded-full bg-primary px-10 py-3 text-sm font-semibold text-white hover:bg-primary-dark transition-colors"
+            >
+              Continue to Vendor Form →
+            </a>
+
+            <button
+              type="button"
+              id="copyVendorLink"
+              class="inline-flex items-center justify-center rounded-full border border-gray-200 px-10 py-3 text-sm font-semibold text-gray-800 hover:bg-gray-50 transition-colors"
+            >
+              Copy Form Link
+            </button>
+          </div>
+
+          <p id="copyMsg" class="mt-3 text-sm text-green-700 hidden">Link copied.</p>
+        </section>
+
+        <!-- Right: Quick FAQ / Steps -->
+        <aside class="bg-white rounded-2xl shadow-lg border border-gray-100 p-6 md:p-8">
+          <h3 class="text-lg font-semibold text-gray-900">How it works</h3>
+
+          <ol class="mt-4 space-y-3 text-sm text-gray-700">
+            <li class="flex gap-3">
+              <span class="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-secondary text-gray-900 font-semibold">1</span>
+              <span>Click “Open Vendor Application Form”.</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-secondary text-gray-900 font-semibold">2</span>
+              <span>Fill the details and upload any required files.</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-secondary text-gray-900 font-semibold">3</span>
+              <span>Submit the form — your response is recorded automatically.</span>
+            </li>
+          </ol>
+
+          <div class="mt-6 rounded-xl border border-gray-200 bg-gray-50 p-5">
+            <p class="text-sm font-semibold text-gray-900">Note</p>
+            <p class="mt-2 text-sm text-gray-600">
+              If you can’t upload files, try opening the form in Chrome and ensure you’re signed in.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script>
+    // Copy link button (nice UX, no dependencies)
+    (function () {
+      const btn = document.getElementById('copyVendorLink');
+      const msg = document.getElementById('copyMsg');
+      const url = "https://forms.gle/WLRwq1WApsHUJb819";
+
+      if (!btn) return;
+
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(url);
+          msg && msg.classList.remove('hidden');
+          setTimeout(() => msg && msg.classList.add('hidden'), 1500);
+        } catch (e) {
+          // Fallback if clipboard API blocked
+          prompt("Copy this vendor form link:", url);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
